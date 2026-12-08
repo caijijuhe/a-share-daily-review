@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-08 A股收盘复盘：108 家涨停的超跌反抽，机器人 25 只成主线，商业航天首板集群接力</title>
+<style>
+
+:root{
+  --up:#c62828; --dn:#2e7d32; --ink:#15181d; --ink2:#3c4450; --muted:#6b7280;
+  --line:#e5e8ec; --bg:#f6f7f9; --card:#ffffff; --accent:#0b3d91; --accent2:#c9a227;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.72}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 64px}
+header.top{background:linear-gradient(135deg,#0b1220 0%,#12233d 55%,#1d3b5c 100%);color:#fff;padding:34px 0 26px;margin-bottom:22px}
+header.top .wrap{padding-bottom:0}
+.tagline{font-size:12px;letter-spacing:.18em;color:#9fc3e8;margin-bottom:8px}
+h1{font-size:27px;line-height:1.35;margin:0 0 10px;font-weight:700}
+.sub{color:#d6e4f2;font-size:13.5px;line-height:1.7}
+.meta{margin-top:14px;font-size:12px;color:#9fc3e8;border-top:1px solid rgba(255,255,255,.15);padding-top:12px}
+.meta span{margin-right:16px;white-space:nowrap}
+h2{font-size:19px;margin:38px 0 12px;padding-left:11px;border-left:4px solid var(--accent);line-height:1.4}
+h3{font-size:15.5px;margin:22px 0 8px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0 8px 0;padding-left:22px}
+li{margin:4px 0}
+.small{font-size:12.5px;color:var(--muted)}
+.up{color:var(--up);font-weight:600}
+.dn{color:var(--dn);font-weight:600}
+.flat{color:var(--muted)}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:10px;margin:16px 0 4px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.kpi .k{font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.kpi .v{font-size:21px;font-weight:700;line-height:1.3;margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi .n{font-size:11px;color:var(--muted);margin-top:2px}
+.verdict{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent2);border-radius:8px;padding:14px 16px;margin:18px 0}
+.verdict b{color:#8a6d13}
+.note{background:#f0f4fb;border:1px solid #d6e2f5;border-radius:8px;padding:11px 14px;font-size:13px;color:#274469;margin:14px 0}
+.warn{background:#fff7f2;border:1px solid #f6d8c4;border-radius:8px;padding:11px 14px;font-size:13px;color:#8a4413;margin:14px 0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:12px 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:#eef1f5;border-radius:3px;padding:0 4px;word-break:break-all;overflow-wrap:anywhere}
+.src code,.footnote code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;font-size:12.8px;min-width:600px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top}
+table.txt th,table.txt td{white-space:normal}
+th{background:#eef1f5;color:var(--ink2);font-weight:600;font-size:12.2px;position:sticky;top:0}
+tr:last-child td{border-bottom:none}
+tbody tr:nth-child(even){background:#fafbfc}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;padding:1px 6px;border-radius:4px;font-size:11px;font-weight:600;line-height:1.6}
+.b-hi{background:#fdeaea;color:#b3261e}
+.b-mid{background:#fff5e0;color:#8a5a00}
+.b-ok{background:#e8f4ea;color:#1f6b28}
+.b-info{background:#e8eefb;color:#1f3f86}
+.b-grey{background:#eef0f3;color:#4b5563}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.two>*{min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card.good{border-top:3px solid #b3261e}
+.card.bad{border-top:3px solid #1f6b28}
+.card h3{margin-top:0}
+.chk{background:#0f1a2b;color:#e6eef8;border-radius:10px;padding:16px 18px;margin:16px 0}
+.chk h3{color:#fff;margin-top:0}
+.chk ol{padding-left:20px}
+.chk li{margin:6px 0}
+.chk b{color:#ffd36b}
+.risk{font-size:12.5px;color:#8a4413;background:#fff7f2;border:1px dashed #e8b98f;border-radius:8px;padding:10px 14px;margin:22px 0 0}
+.src{font-size:12px;color:var(--muted);border-top:1px solid var(--line);margin-top:26px;padding-top:14px;line-height:1.85}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:13px;columns:2;column-gap:24px}
+.toc a{color:var(--accent);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.footnote{font-size:12.5px;color:var(--muted);margin-top:6px}
+@media (max-width:760px){
+  h1{font-size:21px} h2{font-size:17px} body{font-size:14px}
+  .two{grid-template-columns:minmax(0,1fr)} .toc{columns:1}
+  .kpi{grid-template-columns:repeat(2,1fr)} .kpi .v{font-size:18px}
+  .meta span{white-space:normal;display:inline-block;margin-right:12px}
+  .wrap{padding:0 12px 48px} table{font-size:12px} th,td{padding:7px 8px}
+}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div class="tagline">A-SHARE SHORT-TERM REVIEW · 2026-12-08</div>
+<h1>超跌反抽 108 家涨停：机器人链 25 只成主线，商业航天首板集群接棒，高度仍压在 5 板</h1>
+<div class="sub">结论：今天是<b>情绪修复 + 高低切的普涨反抽日，接力属性为主、趋势属性未确认</b>——涨停从昨日 51 家回升到 <b>108 家</b>，跌停从 42 家降到 <b>4 家</b>，封板率 <b>81.2%</b>，昨日涨停今日中位溢价 <b>+3.02%</b>、13 只续板；但三市成交 <b>1.57 万亿</b>反而缩量 165 亿，创业板指、北证50 仍在 MA5 下方，距 60 日高分别 -32.7%、-24.9%。结构上只有一条真主线——<b>人形机器人链 25 只涨停、成交 127.5 亿（占涨停成交 21.1%）</b>；情绪高度在<b>量子/网安</b>（电科网安 7天5板）；当日新启动的是<b>商业航天/军工首板集群</b>（航展 + C919 250 架订单）。明日仓位 <b>4~5 成</b>，只做主线 2 进 3 与商业航天首板晋级，不接老妖与玄学低价股。</div>
+<div class="meta"><span>数据交易日：2026-12-08（周二，收盘后）</span><span>样本：东财涨停池 108 / 跌停池 4 / 炸板池 25</span><span>口径：涨停家数以涨停池 tc 为准</span><span>龙虎榜：待确认（15:30 未生成）</span></div>
+</div></header>
+<div class="wrap"><div class="kpi">
+<div><div class="k">涨停家数（东财池）</div><div class="v up">108</div><div class="n">12-07 51 / 12-04 37 / 12-03 88</div></div>
+<div><div class="k">跌停家数</div><div class="v dn">4</div><div class="n">12-07 42 / 12-04 57；跌超 9.7% 共 10 只</div></div>
+<div><div class="k">封板率 / 炸板率</div><div class="v">81.2%</div><div class="n">炸板 25 只；12-07 封板率 68.9%</div></div>
+<div><div class="k">三市成交额</div><div class="v">1.57 万亿</div><div class="n">15,687 亿，较上一交易日缩量 165 亿</div></div>
+<div><div class="k">涨跌家数 / 中位数</div><div class="v up">5234 / 312</div><div class="n">中位涨幅 +3.41%，平盘 36 只</div></div>
+<div><div class="k">昨日涨停今日溢价</div><div class="v up">+3.02%</div><div class="n">中位；13/51 续涨停，连板组中位 +3.47%</div></div>
+</div>
+<div class="verdict"><b>一句话总判断：</b>今天是<b>超跌反抽下的普涨修复日，短线接力可做、但高度不够</b>——108 家涨停、5234 只上涨、中位 +3.41%，赚钱效应是近 4 个交易日最好的一天；可代价是<b>成交额缩量 165 亿</b>、上证只靠权重把指数拉回 MA5，创业板指（2335.84）仍在 MA5（2387.96）下方，说明这是<b>存量资金的高低位切换</b>，不是增量资金进场。<b>主线只有一条：人形机器人链</b>（25 只、127.5 亿、两日沉淀 4 只晋级 2 板、2 只创 60 日新高），它是唯一"广度 + 成交额 + 梯队"三样都齐的方向；<b>高度在量子/网安</b>（电科网安 7天5板、换手 19.3%、成交 31.3 亿），但那是老妖不是新方向；<b>商业航天/军工</b> 10 只首板集群（航展 12-07 至 12-13 + 商飞 250 架订单）是当日最新鲜的增量，只是沉淀仅一天。明日仓位 <b>4~5 成</b>：主线 2 进 3 做一只，商业航天首板晋级做一只，机构储存/端侧 AI 低吸做一只，电科网安只在弱转强时参与。</div>
+<div class="toc">
+<a href="#s1">一、盘面定性</a>
+<a href="#s2">二、资金进攻方向</a>
+<a href="#s3">三、持续性本质</a>
+<a href="#s4">四、涨停梯队</a>
+<a href="#s5">五、硬核逻辑 vs 情绪炒作</a>
+<a href="#s6">六、炸板未回封</a>
+<a href="#s7">七、曾涨停今日未涨停</a>
+<a href="#s8">八、未来 1~2 个月方向</a>
+<a href="#s9">九、次日操作计划</a>
+<a href="#s10">十、涨停板题材归类（全量 108 只）</a>
+<a href="#s11">十一、苗头板块挖掘</a>
+<a href="#s12">十二、明日盯盘清单</a>
+</div>
+<div class="note"><b>数据口径：</b>行情截止 2026-12-08 15:30 收盘。涨停/跌停/炸板家数取东方财富 <code>getTopicZTPool</code> / <code>getTopicDTPool</code> / <code>getTopicZBPool</code> 的 <code>tc</code>（108 / 4 / 25）；全市场涨幅 ≥9.8% 的个股 170 只，与涨停 108 只的差额来自创业板/科创 20cm 未封板与北交所 30cm 标的。涨停原因、涨停类型、连板天数取同花顺 <code>limit_up_pool</code>（当日 108 只与东财池一一对应）；均线与 60 日新高按新浪日线（含 12-08 收盘）自算；龙虎榜 15:30 尚未生成，全文标注"待确认"。<b>北交所标的未纳入同花顺涨停池统计（filter=HS,GEM2STAR），北证 30cm 涨停不在 108 只内。</b></div>
+
+<h2 id="s1">一、盘面定性：超跌反抽的普涨修复日，接力行情成立、趋势行情未成立</h2>
+<p><b>结论：以短线接力行情为主，机构资金只是"不砸盘"，没有主动进攻。</b>四条证据链：</p>
+<ul>
+<li><b>赚钱效应是近四日最好。</b>涨停 108 家（昨 51）、跌停 4 家（昨 42）、封板率 81.2%（昨 68.9%）、炸板 25 只；5234 只上涨、312 只下跌，中位涨幅 <b>+3.41%</b>、均值 +3.58%，涨幅 3%~5% 的个股多达 2005 只——这是典型的"人人都涨一点"的普涨结构。</li>
+<li><b>但量能不配合。</b>三市 15,687 亿（沪 7431 + 深 8146 + 北 110），较昨日<b>缩量 165 亿</b>；涨停股合计成交 605.2 亿，只占两市 3.86%。缩量普涨说明是<b>卖压消失后的真空反弹</b>，不是新钱进场，所以只能按"修复"定价，不能按"主升"定价。</li>
+<li><b>指数位置仍是弱势结构。</b>上证 3639.59（+1.08%）刚站上 MA5（3638.14），创业板指 2335.84（+1.51%）仍在 MA5（2387.96）下方、距 60 日高 -32.7%，北证50 825.70（+3.75%）也仍在 MA5（842.02）下方。权重端上证50 反而 -0.06%——<b>今天是权重让位、小票修复</b>，典型的超跌反抽形态。</li>
+<li><b>接力链条是通的。</b>昨日 51 只涨停今日中位 +3.02%，13 只续涨停（25.5%）；其中昨日连板 10 只里 4 只晋级（40%）、中位 +3.47%，昨日首板 41 只里 9 只晋级（22.0%）。昨日 42 只跌停今日中位 +2.02%、23 只收红——<b>跌停股不再杀，是情绪见底的直接证据</b>。</li>
+</ul>
+<div class="tablewrap"><table><thead><tr><th>指数</th><th class="num">收盘</th><th class="num">涨跌</th><th class="num">MA5</th><th class="num">MA10</th><th class="num">MA20</th><th class="num">距60日高</th><th class="num">近5日</th></tr></thead><tbody>
+<tr><td>上证指数</td><td class="num">3639.59</td><td class="num"><span class="up">+1.08%</span></td><td class="num">3638.14</td><td class="num">3607.82</td><td class="num">3601.14</td><td class="num"><span class="dn">-8.3%</span></td><td class="num"><span class="dn">-0.4%</span></td></tr>
+<tr><td>深证成指</td><td class="num">10768.18</td><td class="num"><span class="up">+1.59%</span></td><td class="num">10833.22</td><td class="num">10730.57</td><td class="num">10728.43</td><td class="num"><span class="dn">-22.6%</span></td><td class="num"><span class="dn">-2.1%</span></td></tr>
+<tr><td>创业板指</td><td class="num">2335.84</td><td class="num"><span class="up">+1.51%</span></td><td class="num">2387.96</td><td class="num">2376.85</td><td class="num">2363.23</td><td class="num"><span class="dn">-32.7%</span></td><td class="num"><span class="dn">-5.4%</span></td></tr>
+<tr><td>科创50</td><td class="num">1366.16</td><td class="num"><span class="up">+2.85%</span></td><td class="num">1367.31</td><td class="num">1333.26</td><td class="num">1294.26</td><td class="num"><span class="dn">-20.0%</span></td><td class="num"><span class="dn">-0.4%</span></td></tr>
+<tr><td>上证50</td><td class="num">2820.38</td><td class="num"><span class="dn">-0.06%</span></td><td class="num">2827.32</td><td class="num">2816.95</td><td class="num">2793.88</td><td class="num"><span class="dn">-3.9%</span></td><td class="num"><span class="dn">-0.8%</span></td></tr>
+<tr><td>中证500</td><td class="num">6523.39</td><td class="num"><span class="up">+2.65%</span></td><td class="num">6492.10</td><td class="num">6359.70</td><td class="num">6337.08</td><td class="num"><span class="dn">-17.7%</span></td><td class="num"><span class="up">+0.4%</span></td></tr>
+<tr><td>沪深300</td><td class="num">4013.84</td><td class="num"><span class="up">+0.49%</span></td><td class="num">4029.95</td><td class="num">4020.82</td><td class="num">4007.28</td><td class="num"><span class="dn">-12.5%</span></td><td class="num"><span class="dn">-1.1%</span></td></tr>
+<tr><td>北证50</td><td class="num">825.70</td><td class="num"><span class="up">+3.75%</span></td><td class="num">842.02</td><td class="num">832.32</td><td class="num">834.42</td><td class="num"><span class="dn">-24.9%</span></td><td class="num"><span class="dn">-3.8%</span></td></tr>
+</tbody></table></div>
+<p class="footnote">指数均线为新浪日线（含 12-08 收盘）自算；距 60 日高为收盘价相对近 60 日最高价的偏离。中证 500 +2.65%、科创 50 +2.85% 与上证 50 -0.06% 的背离，说明今天涨的是中小盘与硬科技，不是权重。</p>
+
+<h3>1.1 全市场涨跌分布：普涨，但极端赚钱只集中在 170 只</h3>
+<div class="tablewrap"><table><thead><tr><th>当日涨跌幅区间</th><th class="num">个股数</th><th>解读</th></tr></thead><tbody>
+<tr><td>跌超 9.7%（含跌停 4）</td><td class="num">10</td><td class="txt">只剩 4 只跌停 + 6 只 20cm/北证重挫，杀跌盘基本消失</td></tr>
+<tr><td>-9.7% ~ -7%</td><td class="num">19</td><td class="txt">昨日跌停余波</td></tr>
+<tr><td>-7% ~ -5%</td><td class="num">14</td><td class="txt">—</td></tr>
+<tr><td>-5% ~ -3%</td><td class="num">23</td><td class="txt">—</td></tr>
+<tr><td>-3% ~ 0</td><td class="num">282</td><td class="txt">下跌家数合计仅 312</td></tr>
+<tr><td>0 ~ +3%</td><td class="num">1983</td><td class="txt">主升区间，占比 35.5%</td></tr>
+<tr><td>+3% ~ +5%</td><td class="num">2005</td><td class="txt">最密集区间，人气扩散</td></tr>
+<tr><td>+5% ~ +7%</td><td class="num">853</td><td class="txt">—</td></tr>
+<tr><td>+7% ~ +9.8%</td><td class="num">222</td><td class="txt">含 20cm 涨停前段</td></tr>
+<tr><td>涨超 9.8%（含涨停 108）</td><td class="num">170</td><td class="txt">20cm 未封板 + 北证 30cm 标的贡献 62 只</td></tr>
+</tbody></table></div>
+<p>+3% 以上 3250 只、下跌仅 312 只，这是"全市场一起反弹"的形态；但涨停只有 108 只、涨超 9.8% 也只有 170 只（占比 3.0%），说明<b>反弹的广度极好、强度一般</b>——资金是平均买，不是集中打。这种结构对"低吸"友好，对"打板"要求极高：只有主线最强的几只才有溢价。</p>
+
+<h3>1.2 情绪指标四日对比：家数回到高潮，高度没有</h3>
+<div class="tablewrap"><table><thead><tr><th>交易日</th><th class="num">涨停</th><th class="num">跌停</th><th class="num">炸板</th><th class="num">封板率</th><th class="num">最高身位</th><th class="num">连板家数</th><th class="num">昨日涨停今日溢价</th></tr></thead><tbody>
+<tr><td>2026-12-08（周二）</td><td class="num"><b class="up">108</b></td><td class="num"><b class="dn">4</b></td><td class="num">25</td><td class="num">81.2%</td><td class="num">7天5板</td><td class="num">13</td><td class="num"><span class="up">+3.02%</span></td></tr>
+<tr><td>2026-12-07（周一）</td><td class="num">51</td><td class="num">42</td><td class="num">23</td><td class="num">68.9%</td><td class="num">4 板</td><td class="num">10</td><td class="num"><span class="up">+3.41%</span></td></tr>
+<tr><td>2026-12-04（周五）</td><td class="num">37</td><td class="num">57</td><td class="num">27</td><td class="num">57.8%</td><td class="num">3 板</td><td class="num">10</td><td class="num"><span class="dn">-5.81%</span></td></tr>
+<tr><td>2026-12-03（周四）</td><td class="num">88</td><td class="num">15</td><td class="num">27</td><td class="num">76.5%</td><td class="num">6 板</td><td class="num">14</td><td class="num">—</td></tr>
+</tbody></table></div>
+<p class="note">溢价口径：表中「昨日涨停今日溢价」= 前一交易日涨停股（东财池全样本）在本交易日的中位收盘涨幅，按新浪日 K 收盘价逐只核算，样本 51/51、37/37、88/88 覆盖完整；12-03 行需 11-30 数据，本次未取，记「—」。</p>
+<p>12-04 的 57 家跌停是这轮的情绪冰点，12-07 收缩到 42 家，今天直接砸到 4 家——<b>四天完成了"冰点 → 修复"的完整切换</b>。但要注意：今天 108 家里 95 只是首板（88%），连板只有 13 只，最高身位是 7天5板（电科网安）与 8天5板（新疆火炬）两只老妖，<b>3 板只有 4 只、2 板只有 7 只</b>。家数修复靠首板堆，高度没跟上，这是"修复日"而不是"启动日"的核心特征。</p>
+<p>另外，隔夜外盘是逆风：纳指 -1.49%、费城半导体 -3.96%、特斯拉跌逾 10%、英伟达跌超 5%，但今天 A 股半导体（8 只涨停、72.6 亿）和算力硬件（11 只、62.8 亿）照样大涨——<b>外部利空钝化，是情绪修复的另一面证据</b>，但也意味着若周三英伟达财报不及预期，这条线会集中兑现。</p><h2 id="s2">二、资金进攻方向：一条主线（机器人）＋两条支线（半导体、商业航天）＋一条高度线（量子）</h2>
+<p>108 只涨停按产业归类后只有 13 个主标签，但真正有"合力"的只有四条。判断标准是三条同时成立：<b>只数占比 &gt;8%、成交额占比 &gt;8%、有 2 板以上梯队或两日沉淀</b>。</p>
+<div class="tablewrap"><table><thead><tr><th>方向</th><th>性质</th><th class="num">只数</th><th class="num">成交额</th><th class="num">占涨停成交</th><th class="num">最高身位</th><th>核心股 / 龙头</th><th>资金合力</th></tr></thead><tbody>
+<tr><td>人形机器人链</td><td><span class="badge b-hi">主线</span></td><td class="num">25</td><td class="num">127.5 亿</td><td class="num">21.1%</td><td class="num">2 板（5 只）</td><td class="txt">宁波东力 12天6板 反包（20.3 亿）/ 北特科技 首板新高 / 华翔股份 2板新高 / 夏厦精密 2板 / 新坐标 2板</td><td>强</td></tr>
+<tr><td>半导体 / 存储 / 端侧 AI</td><td><span class="badge b-mid">支线</span></td><td class="num">8</td><td class="num">72.6 亿</td><td class="num">12.0%</td><td class="num">首板</td><td class="txt">瑞芯微 首板（39.8 亿）/ 士兰微 首板（10.0 亿）/ 联芸科技 20cm</td><td>中强（大票带量）</td></tr>
+<tr><td>算力硬件（铜连接/液冷/IDC）</td><td><span class="badge b-mid">支线</span></td><td class="num">11</td><td class="num">62.8 亿</td><td class="num">10.4%</td><td class="num">首板</td><td class="txt">意华股份（10.1 亿）/ 鑫科材料 一字 / 川润股份 液冷</td><td>中（全首板，无高度）</td></tr>
+<tr><td>商业航天 / 军工</td><td><span class="badge b-mid">支线·新</span></td><td class="num">10</td><td class="num">52.4 亿</td><td class="num">8.7%</td><td class="num">首板</td><td class="txt">博云新材（C919 订单）/ 泰嘉股份 缩量封 1.28 亿 / 航天电子（15.6 亿）</td><td>中（首板集群，刚启动）</td></tr>
+<tr><td>量子 / 网安</td><td><span class="badge b-hi">高度线</span></td><td class="num">3</td><td class="num">42.0 亿</td><td class="num">6.9%</td><td class="num">5 板</td><td class="txt">电科网安 7天5板（31.3 亿）/ 华立股份 3板 / 长虹美菱 3板</td><td>弱（仅 3 只，但高度最高）</td></tr>
+<tr><td>消费 / 农业水产</td><td><span class="badge b-grey">支线·杂</span></td><td class="num">15</td><td class="num">85.3 亿</td><td class="num">14.1%</td><td class="num">3 板</td><td class="txt">西安饮食 一字（5天3板）/ 东方海洋 13天7板（29.9 亿）/ 中央商场 / 会稽山</td><td>弱（低价 + 玄学混杂）</td></tr>
+<tr><td>核聚变 / 核电</td><td><span class="badge b-mid">支线·新</span></td><td class="num">6</td><td class="num">38.7 亿</td><td class="num">6.4%</td><td class="num">首板（兰石 4天3板）</td><td class="txt">兰石重装 / 合锻智能 / 西部材料 / 中国铀业</td><td>中（龙头链共振）</td></tr>
+<tr><td>医药</td><td><span class="badge b-grey">散点</span></td><td class="num">3</td><td class="num">22.4 亿</td><td class="num">3.7%</td><td class="num">首板</td><td class="txt">哈药股份（18.4 亿）/ 奥精医疗 / 北大医药</td><td>弱</td></tr>
+<tr><td>黄金珠宝</td><td><span class="badge b-grey">散点</span></td><td class="num">3</td><td class="num">19.3 亿</td><td class="num">3.2%</td><td class="num">首板</td><td class="txt">招金黄金（12.2 亿）/ 四川黄金 / 深中华A</td><td>弱</td></tr>
+<tr><td>光伏 / 风电</td><td><span class="badge b-grey">散点</span></td><td class="num">4</td><td class="num">10.5 亿</td><td class="num">1.7%</td><td class="num">首板</td><td class="txt">森特股份 / 上海艾录 / 天顺风能 / 金辰股份</td><td>弱</td></tr>
+<tr><td>地产 / 基建</td><td><span class="badge b-grey">散点</span></td><td class="num">6</td><td class="num">8.2 亿</td><td class="num">1.4%</td><td class="num">首板</td><td class="txt">荣丰控股 / 黑牡丹 / 光明地产 / 合肥城建</td><td>弱（政策脉冲，盘子极小）</td></tr>
+<tr><td>消费电子</td><td><span class="badge b-grey">散点</span></td><td class="num">2</td><td class="num">8.0 亿</td><td class="num">1.3%</td><td class="num">3 板</td><td class="txt">捷荣技术 3板 / 国光电器</td><td>弱</td></tr>
+<tr><td>其他（电网/教育/汽车/材料）</td><td><span class="badge b-grey">散点</span></td><td class="num">12</td><td class="num">55.6 亿</td><td class="num">9.2%</td><td class="num">首板</td><td class="txt">江淮汽车（20.5 亿）/ 西昌电力 / 风语筑</td><td>弱</td></tr>
+</tbody></table></div>
+<p class="footnote">成交额为涨停股当日成交额合计，分母 605.2 亿；一只股票只记一个主标签，合计 108 只。多标签明细见第十节。</p>
+
+<h3>2.1 主线：人形机器人链（25 只 / 21.1% 成交 / 5 只 2 板）</h3>
+<p><b>它不是"概念普涨"，而是产业节点被重新定价。</b>催化很具体：12 月 4 日特斯拉股东大会，马斯克把 Optimus 的规模化生产时点定在 <b>2027 年四季度前后、目标年产能 100 万台</b>；国内侧，龙溪股份三季报已披露"人形机器人配套关节轴承及组件销售收入 7,460 万元"，宁波东力披露"与尼得科签署战略合作，成为其机器人减速器零部件独家合作伙伴，一期厂房已竣工验收"（同花顺涨停原因，公司公告口径）。<b>从"讲故事"变成"有收入、有产能、有客户"</b>，这是这条线能持续的根本原因。</p>
+<p>盘口结构也最健康：25 只里 5 只 2 板（天元智能、华翔股份、新坐标、夏厦精密、新疆火炬），2 只创 60 日新高（华翔股份、北特科技），昨日 11 只机器人概念涨停里 4 只（夏厦精密、天元智能、华翔股份、新坐标）今日全部晋级 2 板——<b>沉淀率 36%，是所有方向里最高的</b>。缺陷是高度只有 2 板，龙头股（汇川技术 +1.2%、三花智控 +3.0%、拓普集团 +1.5%）涨幅温和，说明产业资金还在观望，这波是游资先动。</p>
+
+<h3>2.2 支线一：半导体 / 存储 / 端侧 AI（8 只 / 12.0% 成交 / 全首板）</h3>
+<p>催化是硬的：12 月 8 日三星电子四季度 DRAM 再涨价，HBM 与服务器 DRAM 部分产品涨幅超 20%，较一年前贵近 3 倍；美银判断存储上行周期延续至 2030 年、全球销售额有望破 2 万亿美元。<b>最关键的信号是瑞芯微 603893 涨停</b>——1029 亿流通市值的机构票，首板封 1.79 亿、成交 39.8 亿，收盘 243.06 元距 60 日高仅 -0.6%，这种票涨停通常是机构在加仓而不是游资在炒。士兰微（408 亿）同样封 1.41 亿。<b>大票带量 + 小票跟风</b>，是支线里质量最好的一条，只是全为首板、没有高度。</p>
+
+<h3>2.3 支线二：商业航天 / 军工（10 只 / 8.7% 成交 / 全首板 / 当日新启动）</h3>
+<p>三条催化叠加：① 第十六届中国国际航空航天博览会 12 月 7 日至 13 日在珠海举办，超 1100 家企业参展，歼-35A 首次真身进馆；② 国家航天局 12 月 6 日发布《重复使用运载火箭标准体系》，首次建立覆盖研制、发射、回收、复用的全链条标准；③ 中国商飞 12 月 8 日在航展签署 <b>250 架飞机订单，其中 C919 210 架</b>（中国证券报）。盘口上博云新材（航空材料）首板封 1.18 亿、泰嘉股份（商业航天 + 服务器电源）封 1.28 亿但量比只有 0.5（缩量首板），航天电子成交 15.6 亿。</p>
+<p>但要看清性质：<b>这是"事件驱动 + 低位补涨"</b>，不是产业趋势启动。10 只全是首板，博云新材距 60 日高还有 -44%，泰嘉股份 -2.3%，说明资金买的是"没涨过的航展概念"。航展 12-13 闭幕，事件窗口只剩 4 个交易日。</p>
+
+<h3>2.4 高度线：量子 / 网安（3 只 / 6.9% 成交 / 5 板）</h3>
+<p>电科网安 002268 走出 <b>7天5板（今日 4 连板）</b>、换手 19.3%、成交 31.3 亿、封单 1.22 亿，是全市场最高标。催化是 12 月 7 日财闻报道"OpenAI 与 Anthropic 正将自身系统向后量子密码迁移的时间从数年后提前至 2027 年上半年"，公司半年报披露已启动抗量子密码机等产品研制。华立股份（量子科技 + 华为，3 板）、长虹美菱（量子科技 + 家电，3 板）跟随。<b>只有 3 只，是"点"不是"面"</b>，它的意义是给出市场情绪的天花板，而不是提供一个可参与的方向。</p>
+
+<h3>2.5 需要点名的"伪方向"：消费/农业里的玄学票</h3>
+<p>15 只消费/农业涨停里，西安饮食（一字）、中央商场（3.50 元 / 10天5板）、东方海洋（13天7板 / 换手 32.9% / 29.9 亿）、獐子岛、襄阳轴承、光洋股份、百洋股份——同花顺涨停原因里直接写着"<b>羊字辈</b>"。这是 2027 羊年跨年妖股的玄学炒作，与内需政策（12-07 政治局会议"推动消费扩容提质"、工信部等五部门乳业 2030 目标）混在同一天，<b>必须拆开看</b>：政策线（会稽山、均瑶健康、一鸣食品）可以低吸，玄学线只能日内博弈。</p><h2 id="s3">三、持续性本质：为什么涨，能涨多久</h2>
+<p>把四条线拆开看，涨的理由完全不同——一条是产业 + 业绩，一条是价格周期，一条是会展事件，一条是纯情绪。持续性判断必须分开给。</p>
+<div class="tablewrap"><table><thead><tr><th>方向</th><th>上涨本质</th><th>关键证据（可核查）</th><th>未来 1~2 周判断</th><th>延续信号 / 证伪条件</th></tr></thead><tbody>
+<tr><td><b>人形机器人</b></td><td>产业逻辑 + 订单兑现</td><td class="txt">马斯克 12-04 定调 2027Q4 量产、年产能 100 万台；龙溪股份机器人关节轴承前三季收入 7,460 万；宁波东力尼得科独家配套、一期厂房竣工验收</td><td><span class="badge b-ok">延续</span> 主线地位 1~2 周不动摇，但要从"广度扩散"切到"高度抬升"</td><td class="txt">延续：概念涨停 ≥15 家连续 3 日、出现 3 板以上；证伪：涨停 &lt;10 家且汇川/三花/拓普同步跌破 5 日线</td></tr>
+<tr><td><b>半导体 / 存储</b></td><td>涨价周期（业绩）</td><td class="txt">三星 Q4 DRAM 再涨 20%、部分超 20%，较一年前贵近 3 倍；美银：上行至 2030 年、全球 2 万亿美元；11 月集成电路出口同比倍增</td><td><span class="badge b-ok">延续</span> 中期逻辑最硬，短期节奏被英伟达财报（周三）左右</td><td class="txt">延续：瑞芯微站稳 228（MA5）、北方华创/中芯不破 5 日线；证伪：三星/美光报价回落，或瑞芯微跌回 228 下方</td></tr>
+<tr><td><b>商业航天 / 军工</b></td><td>会展事件 + 低位补涨</td><td class="txt">珠海航展 12-07~12-13；航天局 12-06《重复使用运载火箭标准体系》；商飞 12-08 签 250 架（C919 210 架）</td><td><span class="badge b-mid">分歧</span> 事件窗口到 12-13，之后看订单落地，本周内强、下周初衰减</td><td class="txt">延续：航展期间每日 ≥5 家涨停、出现 2 板；证伪：12-13 闭幕后无新增订单，博云新材跌回 13.12（MA5）下方</td></tr>
+<tr><td><b>算力硬件</b></td><td>AI 资本开支预期</td><td class="txt">英伟达周三提交季报、盘中传大消息；AI 数据中心抢产能，车企"缺芯"再现</td><td><span class="badge b-mid">分歧</span> 全首板无高度，财报前只能做 T+1</td><td class="txt">延续：意华股份/川润股份次日有 2 板；证伪：英伟达财报不及预期，板块低开 &gt;3%</td></tr>
+<tr><td><b>量子 / 网安</b></td><td>纯事件 + 情绪高度</td><td class="txt">OpenAI/Anthropic 后量子密码迁移提前至 2027H1（12-07 财闻）；电科网安半年报已启动抗量子密码机研制</td><td><span class="badge b-hi">退潮中继</span> 7天5板 + 19.3% 换手 + 31.3 亿成交，是典型高潮特征，2~3 日内见顶</td><td class="txt">延续：电科网安次日弱转强封 6 板且封单 ≥2 亿；证伪：竞价低开或炸板，则整条线当日退潮</td></tr>
+<tr><td><b>消费 / 内需</b></td><td>政策 + 低位</td><td class="txt">12-07 政治局会议"培育和激发内需潜力、推动消费扩容提质、促进投资止跌回稳"；工信部等五部门 12-08 乳业 2030 提质目标</td><td><span class="badge b-ok">延续（慢）</span> 中央经济工作会议前有政策窗口，但打板高度只有 3 板</td><td class="txt">延续：会稽山/均瑶/一鸣出现第二只连板；证伪：消费板块涨停 &lt;5 家，说明只是补涨</td></tr>
+<tr><td><b>可控核聚变</b></td><td>工程节点 + 主题</td><td class="txt">ITER 首个诊断屏蔽模块（DSM）12-08 完成制造交付；2027 核聚变能科技与产业大会定于 2027-01-08 合肥召开；国元证券：2030-2035 商业化验证窗口</td><td><span class="badge b-mid">分歧转延续</span> 主题脉冲，1 月大会前有二次发酵空间</td><td class="txt">延续：西部超导/国光电气/安泰科技不破 5 日线；证伪：龙头回落 &gt;5% 且当日无新涨停</td></tr>
+<tr><td><b>地产 / 基建</b></td><td>政策脉冲</td><td class="txt">政治局会议稳楼市表述；6 只涨停合计仅 8.2 亿成交，中位流通市值 47 亿</td><td><span class="badge b-hi">退潮</span> 一日游概率高，无产业验证</td><td class="txt">延续：出现 2 板且成交放大；证伪：次日无一只连板</td></tr>
+<tr><td><b>黄金</b></td><td>商品价格 + 配置</td><td class="txt">央行连续 25 个月增持黄金（12-08 报道）；纽约金 3,809.65 美元/盎司（12-08 15:30）</td><td><span class="badge b-ok">延续（慢）</span> 金价高位，A 股标的多为低价补涨，弹性大于逻辑</td><td class="txt">延续：金价站稳 3,800 美元；证伪：金价跌破 3,700 美元</td></tr>
+<tr><td><b>农业水产 / "羊"字辈</b></td><td>纯情绪 + 玄学</td><td class="txt">东方海洋 13天7板换手 32.9%、獐子岛、襄阳轴承、光洋股份、百洋股份涨停原因均含"羊字辈"</td><td><span class="badge b-hi">退潮</span> 跨年妖股博弈，纯资金接力，无基本面</td><td class="txt">延续：东方海洋继续放量涨停；证伪：换手 &gt;30% 后炸板，即为派发</td></tr>
+</tbody></table></div>
+
+<h3>3.1 一个必须承认的矛盾：广度爆发 vs 高度不足</h3>
+<p>今天 108 家涨停里 95 家首板、13 家连板、最高 5 板（还是 7 天 5 板的老妖），3 板以上只有 4 只。历史上这种"首板占比 88%"的结构，次日晋级率通常在 20%~25%（今天验证的是昨日首板 22.0% 晋级）。<b>这意味着：明天真正能赚钱的是"打中晋级的那 20%"，而不是"随便买一只涨停股"。</b>所以操作上必须收窄到主线最强的 3~5 只，而不是摊大饼。</p>
+
+<h3>3.2 反抽能不能变反转：三个可验证的条件</h3>
+<ul>
+<li><b>量能：</b>三市成交必须回到 1.7 万亿以上，今天 1.57 万亿是缩量。缩量反弹在 3~5 个交易日内如果不能补量，多数会二次回踩。</li>
+<li><b>指数：</b>创业板指要收复 MA5（2387.96）并站上 MA20（2363.23）；今天收 2335.84，连 MA20 都没摸到。北证50 要收复 842.02。</li>
+<li><b>高度：</b>必须出现新的 3 板以上（现在 3 板只有捷荣技术、华立股份、长虹美菱、西安饮食），且是机器人或半导体方向，而不是量子老妖。若明天 2 板全军覆没，说明这轮只是超跌反抽。</li>
+</ul><h2 id="s4">四、涨停梯队：13 只连板 + 95 只首板，高度压在 5 板，2 板组是明天的胜负手</h2>
+<p>108 只按"身位"分层：<b>4 连板 1 只、3 连板 3 只、2 连板 9 只、首板 95 只</b>（占比 88%）。这个结构说明：<b>今天的 108 家是"首板堆"堆出来的</b>，不是高度带出来的。对打板资金的含义很直接——今天首板的溢价明天才检验，而首板晋级率（今日 22.0%）低于连板晋级率（40%），说明资金只认"已经确认的强势"，不愿意付首板的钱。</p>
+<div class="tablewrap"><table class="txt"><thead><tr><th>身位</th><th class="num">只数</th><th>个股（代码）</th><th>盘口身份</th><th class="num">封单</th><th class="num">换手</th><th class="num">成交</th><th>明日看点 / 破解</th></tr></thead><tbody>
+<tr><td><span class="badge b-hi">4 连板（7天5板）</span></td><td class="num">1</td><td>电科网安 002268</td><td>换手板 14:20 首封，零开板</td><td class="num">1.22 亿</td><td class="num">19.3%</td><td class="num">31.3 亿</td><td>唯一高度标，抗量子密码+卫星安全（央企）；今日已创 60 日新高。5 进 6 只看"弱转强"，不做高开一致性。</td></tr>
+<tr><td><span class="badge b-mid">3 连板</span></td><td class="num">3</td><td>捷荣技术 002855、华立股份 603038、长虹美菱 000521</td><td>全换手板；捷荣开板 5 次、华立 2 次、美菱 0 次</td><td class="num">0.23 / 0.62 / 1.47 亿</td><td class="num">14.5% / 14.3% / 9.2%</td><td class="num">5.0 / 6.0 / 4.7 亿</td><td>三只都不是主线（消费电子/量子/家电），美菱靠"量子+增持"+新高最硬；捷荣封单仅 0.23 亿且开板 5 次，是最脆的一只。</td></tr>
+<tr><td><span class="badge b-mid">2 连板</span></td><td class="num">9</td><td>西安饮食 000721、中央商场 600280、绿康生化 002868、会稽山 601579、天元智能 603273、新疆火炬 603080、华翔股份 603112、新坐标 603040、夏厦精密 001306</td><td>一字 1 只（西安饮食）、换手 8 只；新坐标开板 4 次、夏厦 2 次</td><td class="num">0.02~1.21 亿</td><td class="num">1.3%~11.4%</td><td class="num">0.3~4.8 亿</td><td><b>明天的主战场。</b>机器人占 5 只（新疆火炬/华翔/新坐标/夏厦/天元），是唯一"有板块"的 2 板组；消费 4 只（西安/中央/绿康/会稽）基本是低价+玄学，晋级概率低。</td></tr>
+<tr><td><span class="badge b-ok">首板</span></td><td class="num">95</td><td>一字 1（鑫科材料 600255）、T 字 1（远程股份 002692）、其余 93 只换手板；10:00 前首封 37 只（34.3%）</td><td>封单 ≥1 亿 13 只</td><td class="num">—</td><td class="num">中位 5.7%</td><td class="num">中位 2.1 亿</td><td>95 只里能晋级的通常只有 8~12 只，方向比个股重要：机器人 20 只首板、商业航天 10 只、半导体 8 只、算力 11 只。</td></tr>
+</tbody></table></div>
+
+<h3>4.1 盘口三态：一字 / T 字 / 换手，以及"敢封"与"薄封"</h3>
+<ul>
+<li><b>一字板只有 1 只</b>（鑫科材料 600255，高速铜连接，封 0.63 亿、换手 2.1%、成交 1.1 亿）——今天几乎没有"抢不到"的票，这本身说明资金分歧大、一致性差。</li>
+<li><b>T 字板 1 只</b>（远程股份 002692，拟收购中复碳芯，封 0.36 亿、换手 1.0%）——开盘涨停被砸开再回封，是"分歧转一致"的形态，但成交仅 0.3 亿，说明分歧不够真实。</li>
+<li><b>换手板 105 只</b>，其中 10:00 前首封 37 只、14:00 后首封 10 只（尾盘抢筹）、开板 ≥2 次 22 只、封单 &lt;0.3 亿 34 只——<b>薄封占 31%</b>，明天这批票的竞价直接决定市场情绪。</li>
+<li>真正"硬封"的样本：利欧股份 3.72 亿、东方海洋 2.24 亿、欧菲光 1.90 亿、瑞芯微 1.79 亿、北特科技 1.54 亿、江淮汽车 1.50 亿、长虹美菱 1.47 亿、士兰微 1.41 亿、泰嘉股份 1.28 亿。</li>
+</ul>
+
+<h3>4.2 断板反包：74 只在走"二波"，但只有 5 只有真换手</h3>
+<p>按"近 20 日曾涨停、昨日未涨停、今日重新涨停"的口径（日 K 逐只核对），今天 <b>74 只属于断板反包</b>、21 只是近 20 日首次涨停、13 只是连板接力。反包占比 68.5%，是典型的"超跌反抽日"特征——资金不敢开新仓，只在熟悉的老票上做第二波。分清真伪，只看两条：<b>有没有创新高、换手与封单是否匹配</b>。</p>
+<div class="tablewrap"><table class="txt"><thead><tr><th>个股</th><th>身位</th><th class="num">换手</th><th class="num">封单</th><th class="num">成交</th><th class="num">距 60 日高</th><th>二波性质</th></tr></thead><tbody>
+<tr><td>电科网安 002268</td><td>7天5板（4 连板）</td><td class="num">19.3%</td><td class="num">1.22 亿</td><td class="num">31.3 亿</td><td class="num">+10.0%（新高）</td><td><span class="badge b-hi">二波加速</span>换手充分、封单/成交 3.9%，是真换手二波，但位置已到"最后一棒"区间</td></tr>
+<tr><td>东方海洋 002086</td><td>13天7板（反包 5天3板）</td><td class="num">32.9%</td><td class="num">2.24 亿</td><td class="num">29.9 亿</td><td class="num">+8.1%（新高）</td><td><span class="badge b-hi">二波巨量</span>换手 32.9% 是全场最高，封单/成交仅 7.5%，典型的"换手到顶"</td></tr>
+<tr><td>宁波东力 002164</td><td>12天6板（反包首板）</td><td class="num">17.7%</td><td class="num">0.13 亿</td><td class="num">20.3 亿</td><td class="num">-8.2%</td><td><span class="badge b-mid">二波</span>开板 3 次、封单仅 0.13 亿，靠 20.3 亿成交硬顶，减速器龙头属性真但盘口虚</td></tr>
+<tr><td>鹿山新材 603051</td><td>12天6板（反包首板）</td><td class="num">8.0%</td><td class="num">0.67 亿</td><td class="num">3.3 亿</td><td class="num">-6.4%</td><td><span class="badge b-mid">二波</span>电子皮肤+机器人，换手健康但成交小，是"小资金二波"</td></tr>
+<tr><td>长虹美菱 000521</td><td>3 连板</td><td class="num">9.2%</td><td class="num">1.47 亿</td><td class="num">4.7 亿</td><td class="num">+10.0%（新高）</td><td><span class="badge b-ok">真换手</span>换手 9.2%、封单/成交 31%，封板质量是全场最好的一只</td></tr>
+<tr><td>华翔股份 603112</td><td>2 连板</td><td class="num">7.3%</td><td class="num">0.40 亿</td><td class="num">7.2 亿</td><td class="num">+6.3%（新高）</td><td><span class="badge b-ok">真换手</span>机器人零部件+液冷，开板 1 次后回封，量价最健康</td></tr>
+<tr><td>北特科技 603009</td><td>首板</td><td class="num">4.8%</td><td class="num">1.54 亿</td><td class="num">10.7 亿</td><td class="num">+4.4%（新高）</td><td><span class="badge b-ok">缩量新高</span>量比 0.75，缩量封板+新高，是最不像"反抽"的一只</td></tr>
+<tr><td>獐子岛 002069</td><td>4天2板（反包）</td><td class="num">11.0%</td><td class="num">0.75 亿</td><td class="num">3.1 亿</td><td class="num">+0.5%（新高）</td><td><span class="badge b-grey">玄学新高</span>新高但逻辑是"海洋牧场+国改+羊字辈"，不参与</td></tr>
+<tr><td>如通股份 603036</td><td>首板</td><td class="num">4.5%</td><td class="num">0.46 亿</td><td class="num">1.5 亿</td><td class="num">新高</td><td><span class="badge b-grey">独立</span>油气装备+专精特新，与主线无关，只当个股看</td></tr>
+</tbody></table></div>
+<p>结论：<b>真换手二波只有 3 只</b>——长虹美菱（封板质量最好）、华翔股份（机器人 2 板最健康）、北特科技（缩量新高）；<b>二波尾声 2 只</b>——电科网安、东方海洋，都还有惯性但没有赔率。<b>伪二波</b>是封单 &lt;0.15 亿却成交 20 亿以上的宁波东力这一类：<b>量能是散户的，不是主力的</b>。</p>
+
+<h3>4.3 不断新高：8 只，机器人占 3 只</h3>
+<p>创新高名单（收盘价创 60 日新高）：<b>电科网安、长虹美菱、东方海洋、新疆火炬、獐子岛、北特科技、华翔股份、如通股份</b>。其中机器人链 3 只（新疆火炬、北特科技、华翔股份），是主线有资金持续做多的硬证据；消费/玄学 3 只（东方海洋、獐子岛、长虹美菱），是情绪外溢。<b>"不断新高"要配"缩量或温和放量"才算强</b>：北特（量比 0.75）、华翔（2.72）、长虹美菱（1.18）合格；东方海洋（0.75 但换手 32.9%）属于高位巨量换手，不是加仓信号。</p><h2 id="s5">五、硬核逻辑 vs 情绪炒作：6 只值得接力，8 只坚决回避</h2>
+<p>筛选只用三条硬标准：<b>① 逻辑可验证</b>（有订单、有公告、有可查的产业事件，而非"名字好听"）；<b>② 身位在主线里</b>（机器人/半导体算力/商业航天，而不是玄学与低价）；<b>③ 量价健康</b>（换手 4%~15%、封单/成交 ≥5% 且非无量板、不破 5 日线）。三条缺一条就降级。</p>
+
+<h3>5.1 值得接力：逻辑可验证 + 主线身位 + 量价健康</h3>
+<div class="tablewrap"><table class="txt"><thead><tr><th>个股</th><th>身位 / 盘口</th><th>逻辑锚点（可核查）</th><th>买点</th><th>止损</th><th>放弃条件</th></tr></thead><tbody>
+<tr><td><b>华翔股份 603112</b></td><td>2 板 · 换手 7.3% · 封 0.40 亿 · 成交 7.2 亿 · 60 日新高</td><td>压缩机零部件主业 + 机器人零部件（丝杠/关节件）+ 液冷，属机器人链"业绩能对上"的一类；两日沉淀股，12-07 与 12-08 连续封板</td><td>低吸 18.9~19.5（今日涨停价下方 1%~2%）；打板 21.10</td><td>17.80（今日开盘价，破则形态走坏）</td><td>竞价低于 18.00（-6%）或开盘 30 分钟封单始终 &lt;0.2 亿</td></tr>
+<tr><td><b>北特科技 603009</b></td><td>首板 · 换手 4.8% · 封 1.54 亿 · 量比 0.75 · 新高</td><td>人形机器人丝杠 + 昆山基地投产（产能落地是可验证的产业进度）；缩量封板说明抛压小</td><td>回踩 64~66 低吸；打板 74.42</td><td>61.01（今日开盘价/缺口下沿），或 MA5 60.17</td><td>高开 &gt;5% 且 10 点前不封板（说明是抢跑不是承接）</td></tr>
+<tr><td><b>博云新材 002297</b></td><td>首板 · 换手 4.9% · 封 1.18 亿 · 位置低（距 60 日高 -44%）</td><td>大飞机刹车材料 + 航空航天粉末冶金；12-08 商飞签 250 架（C919 210 架）为当日新催化，订单可核查</td><td>13.10~13.45 低吸；打板 14.76</td><td>12.60</td><td>商业航天板块 10:30 前涨停不足 3 家（说明催化没扩散）</td></tr>
+<tr><td><b>瑞芯微 603893</b></td><td>首板 · 换手 4.1% · 封 1.79 亿 · 成交 39.8 亿（全场最大）</td><td>端侧 AI SoC + AIoT；三星 Q4 DRAM 再涨 20%（12-08）与"存储上行至 2030"（美银）是产业级催化，端侧 AI 是存储涨价的下游受益</td><td>回踩 228~232（MA5 228.36）低吸，不追高</td><td>218.10（今日最低）</td><td>英伟达周三季报不及预期导致半导体整体低开 &gt;3%</td></tr>
+<tr><td><b>泰嘉股份 002843</b></td><td>首板 · 换手 5.7% · 封 1.28 亿 · 量比 0.47（缩量）</td><td>锯切工具龙头 + 服务器电源 + 商业航天结构件；缩量首板、封单/成交 54%，是最"干净"的一只</td><td>低吸 16.30~16.60；打板 18.63（需封单 ≥0.5 亿）</td><td>15.25（跌停价上方一档）/ 15.60</td><td>封单 &lt;0.3 亿就封板（假封），或成交突然放到 6 亿以上</td></tr>
+<tr><td><b>意华股份 002897</b></td><td>首板 · 换手 10.7% · 封 1.13 亿 · 成交 10.1 亿</td><td>铜缆高速连接 + 高速连接器 + 液冷送样，算力硬件里"连接"环节的弹性品种</td><td>回踩 50.70~51.50（MA5 50.74）低吸</td><td>48.60（今日最低）</td><td>算力硬件 10:30 前不足 3 家涨停，或高开 &gt;4%</td></tr>
+</tbody></table></div>
+<p class="note"><b>排序说明：</b>华翔股份与北特科技的作用不同——华翔是"唯一有板块的 2 板"，打的是主线晋级；北特是"缩量新高首板"，打的是趋势延续。若只能买两只，取华翔 + 博云新材（一个主线、一个当日最新催化）；若只做低吸，取瑞芯微 + 意华。</p>
+
+<h3>5.2 坚决回避：无逻辑、纯情绪、跟风与位置差</h3>
+<div class="tablewrap"><table class="txt"><thead><tr><th>个股</th><th>表象</th><th>为什么危险（数据）</th><th>什么情况下才看</th></tr></thead><tbody>
+<tr><td><b>东方海洋 002086</b></td><td>13天7板、封 2.24 亿、新高</td><td>换手 <b>32.9%</b>、成交 <b>29.9 亿</b>，封单/成交仅 7.5%；逻辑是"海洋养殖+大健康+董事会换届+羊字辈"，<b>题材无法验证</b>。二波到"巨量换手"阶段，接力等于接最后一棒</td><td>不做接力；只在跌停板附近做反抽（且不推荐）</td></tr>
+<tr><td><b>襄阳轴承 000678</b></td><td>涨停、封 1.26 亿、换手 16.3%</td><td>收盘 17.47 <b>低于 MA5（17.84）与 MA10（19.24）</b>——涨停都没把股价拉回 5 日线，属于"假强"；"羊"字辈玄学标签</td><td>站上 MA10（19.24）再谈，现在不看</td></tr>
+<tr><td><b>西安饮食 000721</b></td><td>一字板、封 1.21 亿、5天3板</td><td>成交仅 <b>0.6 亿</b>、换手 <b>1.7%</b>——一字板买不到，且这种无量板打开即是出货窗口；资产出售+老字号，无产业逻辑</td><td>不做；若打开放量到 3 亿以上再观察</td></tr>
+<tr><td><b>中央商场 600280</b></td><td>2 板、封 0.74 亿、3.50 元</td><td>10天5板、量比 <b>0.29</b>（越涨越缩量）、低价股；百货零售+剥离亏损，纯低价情绪</td><td>不做</td></tr>
+<tr><td><b>绿康生化 002868</b></td><td>2 板、封 0.55 亿</td><td>换手 <b>1.3%</b>、成交 <b>0.3 亿</b>，封单是成交的 1.8 倍——<b>无量封板</b>，卖出流动性都没有</td><td>不做</td></tr>
+<tr><td><b>新疆火炬 603080</b></td><td>8天5板、2 连板、新高</td><td>主营燃气，靠"滚珠丝杠+股权转让"故事；成交 3.6 亿、换手 11.4%，是<b>机器人链里的老妖跟风票</b>，身位比主线龙头还高但逻辑最虚</td><td>只在机器人链出现新龙头时，作为"补涨高度标"观察</td></tr>
+<tr><td><b>獐子岛 002069</b></td><td>4天2板、封 0.75 亿、新高</td><td>与东方海洋、好当家、百洋股份同属"海洋牧场+羊字辈"团伙，<b>同涨同跌、无法独立定价</b></td><td>不做</td></tr>
+<tr><td><b>深中华A 000017</b></td><td>首板、封 0.39 亿、5.69 元</td><td>黄金珠宝低价股，距 60 日高 -40%，金价上涨的"最远端跟风"，无业绩、无订单</td><td>不做；黄金要看招金黄金、四川黄金这类有矿的</td></tr>
+</tbody></table></div>
+<div class="warn"><b>一句话记住差别的：</b>值得接力的 6 只，明天即使不涨停也能"卖得掉"（有成交、有换手、有主线承接）；回避的 8 只，明天不涨停就是"卖不掉"（无量一字、封单虚高、玄学团伙）。<b>超跌反抽日最贵的错误，是把"涨得多"当成"强"。</b></div><h2 id="s6">六、炸板未回封 25 只：3 只值得盯修复，其余是"当日情绪的残渣"</h2>
+<p>今日封板率 81.2%（108/(108+25)）、炸板率 18.8%，比 12-07 的 68.9% 明显改善——<b>炸板率 20% 以内属于健康区间</b>。但 25 只炸板里有 8 只收盘涨幅已回落到 +6% 以下（其中 2 只几乎吐光涨幅），说明大部分炸板不是"洗盘"，而是<b>承接真的不够</b>。判断修复价值只看三点：① 是否在主线内；② 收盘距涨停多远（&lt;2% 说明只是最后一步没封住）；③ 炸板次数（≥3 次基本是反复撬板出货）。</p>
+<div class="tablewrap"><table class="txt"><thead><tr><th>代码</th><th>名称</th><th class="num">收盘涨幅</th><th class="num">换手%</th><th class="num">成交</th><th class="num">炸板次数</th><th class="num">距涨停</th><th>所属</th><th>炸板原因（推断）</th><th>次日修复</th></tr></thead><tbody><tr><td>688286</td><td>敏芯股份</td><td class="num">+18.39%</td><td class="num">18.5</td><td class="num">8.12 亿</td><td class="num">3</td><td class="num">1.61</td><td class="txt">半导体（MEMS 麦克风）</td><td class="txt">20cm 高位换手 18.5%，炸 3 次后回落，获利盘集中兑现</td><td><span class="badge b-mid">中</span></td></tr><tr><td>688290</td><td>景业智能</td><td class="num">+18.38%</td><td class="num">4.3</td><td class="num">2.17 亿</td><td class="num">2</td><td class="num">1.62</td><td class="txt">自动化设备（核工业机器人）</td><td class="txt">20cm 核心票，炸 2 次，收盘仍在 +18% 高位，主要是抛压而非趋势破坏</td><td><span class="badge b-hi">中高</span></td></tr><tr><td>688636</td><td>智明达</td><td class="num">+16.19%</td><td class="num">21.3</td><td class="num">9.47 亿</td><td class="num">1</td><td class="num">3.81</td><td class="txt">军工电子（机载/商业航天）</td><td class="txt">当日主线内最强 20cm，成交 9.47 亿、换手 21.3%，尾盘冲板未封，属高位分歧</td><td><span class="badge b-hi">中高</span></td></tr><tr><td>688071</td><td>华依科技</td><td class="num">+14.73%</td><td class="num">17.9</td><td class="num">5.23 亿</td><td class="num">1</td><td class="num">5.27</td><td class="txt">专用设备（汽车测试/机器人）</td><td class="txt">20cm 跟风，炸板后回落至 +14.7%，换手 17.9% 偏大</td><td><span class="badge b-mid">中</span></td></tr><tr><td>300892</td><td>品渥食品</td><td class="num">+13.70%</td><td class="num">24.4</td><td class="num">3.45 亿</td><td class="num">2</td><td class="num">6.30</td><td class="txt">饮料乳品（乳业政策）</td><td class="txt">五部门乳业 2030 目标催化，20cm 炸 2 次，换手 24.4% 偏高</td><td><span class="badge b-mid">中</span></td></tr><tr><td>002848</td><td>高斯贝尔</td><td class="num">+9.81%</td><td class="num">12.0</td><td class="num">2.64 亿</td><td class="num">11</td><td class="num">0.19</td><td class="txt">黑色家电（高频覆铜板）</td><td class="txt">全天炸 11 次，典型的庄股式反复，封不住就是出货</td><td><span class="badge b-grey">低</span></td></tr><tr><td>000595</td><td>新能股份</td><td class="num">+8.42%</td><td class="num">4.6</td><td class="num">2.58 亿</td><td class="num">1</td><td class="num">1.58</td><td class="txt">电力</td><td class="txt">跟风电力小票，炸 1 次，无板块效应</td><td><span class="badge b-grey">低</span></td></tr><tr><td>603819</td><td>神力股份</td><td class="num">+8.37%</td><td class="num">5.3</td><td class="num">1.46 亿</td><td class="num">3</td><td class="num">1.63</td><td class="txt">电机（机器人/军工）</td><td class="txt">炸 3 次，成交仅 1.46 亿，承接不足</td><td><span class="badge b-grey">低</span></td></tr><tr><td>605111</td><td>新洁能</td><td class="num">+8.16%</td><td class="num">7.1</td><td class="num">10.56 亿</td><td class="num">1</td><td class="num">1.84</td><td class="txt">半导体（功率器件）</td><td class="txt">成交 10.56 亿的大票，炸板说明半导体大资金分歧</td><td><span class="badge b-mid">中</span></td></tr><tr><td>000510</td><td>新金路</td><td class="num">+7.93%</td><td class="num">9.7</td><td class="num">5.02 亿</td><td class="num">1</td><td class="num">2.07</td><td class="txt">化学原料（PVC）</td><td class="txt">低价周期股脉冲，无主线属性</td><td><span class="badge b-grey">低</span></td></tr><tr><td>002931</td><td>锋龙股份</td><td class="num">+7.83%</td><td class="num">11.4</td><td class="num">10.67 亿</td><td class="num">1</td><td class="num">2.17</td><td class="txt">通用设备（园林机械/机器人）</td><td class="txt">成交 10.67 亿、换手 11.4%，机器人链跟风，炸板后回落 2.2%</td><td><span class="badge b-mid">中</span></td></tr><tr><td>600353</td><td>旭光电子</td><td class="num">+7.75%</td><td class="num">7.1</td><td class="num">10.31 亿</td><td class="num">1</td><td class="num">2.25</td><td class="txt">其他电子（真空灭弧室/核聚变）</td><td class="txt">核聚变链，成交 10.31 亿，炸板后回落 2.25%，属主线内分歧</td><td><span class="badge b-mid">中</span></td></tr><tr><td>000586</td><td>汇源通信</td><td class="num">+7.25%</td><td class="num">6.6</td><td class="num">1.18 亿</td><td class="num">1</td><td class="num">2.75</td><td class="txt">通信设备</td><td class="txt">小票跟风，成交 1.18 亿</td><td><span class="badge b-grey">低</span></td></tr><tr><td>002872</td><td>天圣制药</td><td class="num">+7.06%</td><td class="num">35.1</td><td class="num">5.51 亿</td><td class="num">1</td><td class="num">2.94</td><td class="txt">化学制药</td><td class="txt">换手 35.1% 全场第二高，纯资金博弈</td><td><span class="badge b-grey">低</span></td></tr><tr><td>001331</td><td>胜通能源</td><td class="num">+6.88%</td><td class="num">4.0</td><td class="num">3.07 亿</td><td class="num">6</td><td class="num">3.12</td><td class="txt">燃气（LNG）</td><td class="txt">全天炸 6 次，反复撬板</td><td><span class="badge b-grey">低</span></td></tr><tr><td>603608</td><td>天创股份</td><td class="num">+6.74%</td><td class="num">9.4</td><td class="num">7.57 亿</td><td class="num">2</td><td class="num">3.26</td><td class="txt">服装家纺</td><td class="txt">炸 2 次，无逻辑</td><td><span class="badge b-grey">低</span></td></tr><tr><td>600520</td><td>三佳科技</td><td class="num">+6.13%</td><td class="num">19.4</td><td class="num">7.16 亿</td><td class="num">3</td><td class="num">3.87</td><td class="txt">半导体（封装设备）</td><td class="txt">炸 3 次、换手 19.4%，半导体二线</td><td><span class="badge b-grey">低</span></td></tr><tr><td>002655</td><td>共达电声</td><td class="num">+5.86%</td><td class="num">6.1</td><td class="num">5.86 亿</td><td class="num">1</td><td class="num">4.14</td><td class="txt">消费电子（声学/AI 眼镜）</td><td class="txt">炸 1 次，AI 眼镜方向但无板块</td><td><span class="badge b-grey">低</span></td></tr><tr><td>001376</td><td>百通能源</td><td class="num">+5.71%</td><td class="num">4.2</td><td class="num">1.77 亿</td><td class="num">2</td><td class="num">4.29</td><td class="txt">电力</td><td class="txt">炸 2 次，小票</td><td><span class="badge b-grey">低</span></td></tr><tr><td>001226</td><td>拓山重工</td><td class="num">+5.44%</td><td class="num">5.7</td><td class="num">0.84 亿</td><td class="num">1</td><td class="num">4.56</td><td class="txt">工程机械</td><td class="txt">成交 0.84 亿，量太小</td><td><span class="badge b-grey">低</span></td></tr><tr><td>000428</td><td>华天酒店</td><td class="num">+5.25%</td><td class="num">5.6</td><td class="num">1.96 亿</td><td class="num">1</td><td class="num">4.75</td><td class="txt">酒店餐饮</td><td class="txt">跟风消费，无逻辑</td><td><span class="badge b-grey">低</span></td></tr><tr><td>002405</td><td>四维图新</td><td class="num">+5.12%</td><td class="num">3.0</td><td class="num">4.04 亿</td><td class="num">1</td><td class="num">4.88</td><td class="txt">软件开发（智能驾驶）</td><td class="txt">成交 4.04 亿，智驾方向但板块无涨停</td><td><span class="badge b-grey">低</span></td></tr><tr><td>002178</td><td>延华智能</td><td class="num">+4.98%</td><td class="num">7.2</td><td class="num">2.30 亿</td><td class="num">1</td><td class="num">5.02</td><td class="txt">软件开发</td><td class="txt">小票脉冲</td><td><span class="badge b-grey">低</span></td></tr><tr><td>603838</td><td>四通股份</td><td class="num">+0.42%</td><td class="num">8.2</td><td class="num">3.87 亿</td><td class="num">2</td><td class="num">9.58</td><td class="txt">家居（重组/光通信）</td><td class="txt">收在 +0.42%，几乎吐出全部涨幅</td><td><span class="badge b-grey">低</span></td></tr><tr><td>001255</td><td>博菲电气</td><td class="num">+-0.57%</td><td class="num">17.9</td><td class="num">3.87 亿</td><td class="num">1</td><td class="num">10.57</td><td class="txt">塑料（绝缘材料/核电）</td><td class="txt">收绿 -0.57%，是本轮最差的炸板</td><td><span class="badge b-grey">低</span></td></tr></tbody></table></div>
+<h3>6.1 三个重点：智明达、景业智能、新洁能</h3>
+<div class="two">
+<div class="card good">
+<h3>智明达 688636 · +16.19%</h3>
+<ul>
+<li><b>身份：</b>军工电子/机载嵌入式，属当日"商业航天/军工"支线里最强的 20cm。</li>
+<li><b>盘口：</b>成交 9.47 亿、换手 21.3%、炸 1 次，收盘距涨停仅 3.8%——<b>是抛压，不是破坏</b>。</li>
+<li><b>修复条件：</b>明日商业航天板块 10:30 前有 ≥3 家涨停（航展 12-07~13 仍在进行），且它不低开 &gt;3%，则修复概率中高。</li>
+<li><b>不做：</b>若板块只剩它一只红盘，说明航展题材只有一天热度。</li>
+</ul>
+</div>
+<div class="card good">
+<h3>景业智能 688290 · +18.38%</h3>
+<ul>
+<li><b>身份：</b>核工业机器人（乏燃料处理自动化），是"机器人 × 核电"的交叉票。</li>
+<li><b>盘口：</b>成交仅 2.17 亿、换手 4.3%、炸 2 次但收在 +18.4%——<b>量小、抛压轻，封不住只是买盘不够主动</b>。</li>
+<li><b>修复条件：</b>ITER 首个 DSM 12-08 交付（河南日报）+ 2027-01-08 合肥核聚变大会，核聚变链有 1 月催化，回踩不破 5 日线即可再看。</li>
+<li><b>风险：</b>科创板 20cm 波动大，仓位不超过 1 成。</li>
+</ul>
+</div>
+</div>
+<div class="tablewrap"><table class="txt"><thead><tr><th>炸板股</th><th>炸板原因归类</th><th>次日修复概率</th><th>操作含义</th></tr></thead><tbody>
+<tr><td>新洁能 605111（+8.16%，10.56 亿）</td><td>半导体大票资金分歧：功率器件涨价预期 vs 隔夜费半 -3.96%、英伟达 -5%</td><td><span class="badge b-mid">中</span></td><td>大票炸板不追，等英伟达周三季报落地后看方向；若半导体整体回踩，它是低吸标的而不是打板标的</td></tr>
+<tr><td>敏芯股份 688286（+18.39%，8.12 亿）</td><td>20cm 高位换手 18.5%、炸 3 次，获利盘集中兑现</td><td><span class="badge b-mid">中</span></td><td>炸 3 次说明多头组织力差，只在缩量回踩 5 日线时看</td></tr>
+<tr><td>品渥食品 300892（+13.70%，24.4% 换手）</td><td>乳业政策（12-08 五部门 2030 目标）脉冲，20cm 换手过大</td><td><span class="badge b-mid">中</span></td><td>政策类首日炸板，次日通常还有一次冲高，但不适合追</td></tr>
+<tr><td>高斯贝尔 002848（+9.81%，炸 11 次）</td><td>反复撬板，庄股式走势</td><td><span class="badge b-grey">低</span></td><td>炸 11 次 = 资金在自买自卖，直接放弃</td></tr>
+<tr><td>四通股份 603838 / 博菲电气 001255</td><td>收盘几乎吐出全部涨幅（+0.42% / -0.57%）</td><td><span class="badge b-grey">低</span></td><td>当日最差的炸板，次日大概率低开，别接</td></tr>
+</tbody></table></div>
+<p class="note"><b>一句结论：</b>炸板池里能做的只有"主线内 + 距涨停 &lt;5% + 炸板 ≤2 次"的 3 只（智明达、景业智能、新洁能）；炸 3 次以上或收回绿的，明天开盘就是卖压，不要用"炸板=洗盘"自我安慰。</p><h2 id="s7">七、曾涨停/连板但今日未涨停：38 只里只留 11 只趋势完好的</h2>
+<p>12-07 的 51 只涨停股中，今天有 13 只续板、38 只未再涨停。筛选条件是三条同时成立：<b>收盘仍在 MA5 与 MA10 上方</b>、<b>缩量或温和换手（不爆量滞涨）</b>、<b>契合主线或有可验证逻辑</b>。用这三条砍掉 27 只，剩下 11 只。</p>
+<div class="tablewrap"><table class="txt"><thead><tr><th>个股</th><th>昨日身位</th><th class="num">今日涨幅</th><th class="num">收盘 / MA5</th><th class="num">距 60 日高</th><th class="num">成交 / 换手</th><th>题材与形态</th><th>再启动条件</th></tr></thead><tbody>
+<tr><td><b>华映科技 000536</b></td><td>4 连板</td><td class="num">+2.75%</td><td class="num">4.49 / 上</td><td class="num">新高</td><td class="num">14.2 亿 / 11.8%</td><td>显示面板+华为+福建国资；4 板后首日不破 5 日线且收盘创 60 日新高，是"高位换手不走"的最强形态</td><td>明日守住 MA5（3.94）且成交不低于 8 亿，即具备 5 板反包基础</td></tr>
+<tr><td><b>格尔软件 603232</b></td><td>6天5板（昨 4 连板）</td><td class="num">+2.58%</td><td class="num">21.86 / 上</td><td class="num">新高</td><td class="num">1.1 亿 / 2.3%</td><td>抗量子密码+AI 安全，<b>缩量新高</b>（成交仅 1.1 亿、换手 2.3%）——筹码高度锁定</td><td>明日只要不破 19.23（MA5），随时可能再度封板；它是电科网安的"影子票"</td></tr>
+<tr><td><b>神州信息 000555</b></td><td>3 连板</td><td class="num">+3.39%</td><td class="num">13.42 / 上</td><td class="num">新高</td><td class="num">6.8 亿 / 5.4%</td><td>量子科技+华为昇腾+银行核心系统；断板不破位、缩量新高</td><td>量子链再度活跃（电科网安 6 板 / 格尔软件 6 板）时是首选跟随</td></tr>
+<tr><td><b>恒而达 300946</b></td><td>首板</td><td class="num">+0.08%</td><td class="num">38.90 / 上</td><td class="num">-3.7%</td><td class="num">2.5 亿 / 9.1%</td><td>行星滚柱丝杠+人形机器人，机器人链里"丝杠纯正度"最高的小票</td><td>回踩 36.2（MA5）缩量止跌 + 机器人板块再出 3 家涨停，则二次启动</td></tr>
+<tr><td><b>昆船智能 301311</b></td><td>3天2板</td><td class="num">+1.88%</td><td class="num">20.58 / 上</td><td class="num">-1.8%</td><td class="num">4.3 亿 / 9.2%</td><td>中船系+智能物流+机器人；距新高仅 1.8%，平台未破</td><td>突破 20.96（60 日高）即打开空间，需中船系或机器人同步走强</td></tr>
+<tr><td><b>博菲电气 001255</b></td><td>3 连板</td><td class="num">-0.57%</td><td class="num">27.90 / 上</td><td class="num">-0.6%</td><td class="num">3.0 亿 / 14.0%</td><td>绝缘材料+核电+航天；今日炸板收绿但收盘仍在 5 日线上、距新高 0.6%</td><td>核聚变/核电链再起（1 月大会前）时是最好的"低位接力"标的，破 25.2（MA5）作废</td></tr>
+<tr><td><b>华宝股份 300741</b></td><td>首板（20cm）</td><td class="num">+12.38%</td><td class="num">21.97 / 上</td><td class="num">-25.8%</td><td class="num">3.2 亿 / 2.7%</td><td>新型烟草+AI 辅助调香；20cm 未封但收 +12.38%、换手仅 2.7%，是"缩量大涨"</td><td>明日若再冲 20cm，说明是趋势资金而不是打板资金，可低吸不追板</td></tr>
+<tr><td><b>闽发铝业 002578</b></td><td>首板</td><td class="num">+6.61%</td><td class="num">4.84 / 上</td><td class="num">-20.4%</td><td class="num">5.8 亿 / 15.1%</td><td>液冷铝材+光伏边框+机器人布局；低价+算力液冷双属性</td><td>液冷方向再出涨停（川润股份/意华股份）时，它是低位补涨首选，破 4.33（MA5）放弃</td></tr>
+<tr><td><b>金徽酒 603919</b></td><td>2 连板</td><td class="num">+3.54%</td><td class="num">19.59 / 上</td><td class="num">新高</td><td class="num">6.3 亿 / 6.9%</td><td>白酒；断板但收盘新高，是内需政策链里唯一走出趋势的</td><td>内需/白酒再轮动到时有溢价，但白酒不是短线主线，只做观察</td></tr>
+<tr><td><b>家家悦 603708</b></td><td>4天2板</td><td class="num">+4.16%</td><td class="num">11.52 / 上</td><td class="num">新高</td><td class="num">4.7 亿 / 7.1%</td><td>连锁超市+AI 应用；收盘新高、形态最稳</td><td>消费政策（政治局会议扩内需）发酵时是低吸标的，不参与打板</td></tr>
+<tr><td><b>若羽臣 003010</b></td><td>首板</td><td class="num">+5.63%</td><td class="num">30.97 / 上</td><td class="num">-3.8%</td><td class="num">2.9 亿 / 4.4%</td><td>自有品牌+三季报增长；断板后放量再涨，趋势未破</td><td>距新高 3.8%，突破 32.2 可看，属个股行情不属板块</td></tr>
+</tbody></table></div>
+<h3>7.1 被剔除的与需要单独盯的</h3>
+<ul>
+<li><b>创新医疗 002173（-6.90%）</b>：跌破 MA5，脑机接口高位破位，剔除。</li>
+<li><b>澳洋健康 002172（-1.66%）</b>：收盘同时跌破 MA5 与 MA10，剔除。</li>
+<li><b>深圳华强 000062（-2.86%，成交 43.6 亿）</b>：7天5板后<b>巨量滞涨</b>——虽然还在 MA5 上方，但 43.6 亿的成交是全场个股第一，属于"高位换手到顶"的典型信号，<b>不接力、只观察</b>；若明日缩量收红可再看，若放量跌破 26.86（MA5）则确认出货。</li>
+<li><b>星光股份 002076（-4.27%，5天3板）</b>：量子+信息安全，但破位下行，剔除；量子链只留电科网安、格尔软件、神州信息三只。</li>
+</ul>
+<p class="note"><b>这一节的操作意义：</b>11 只里明天真正可能涨停的不超过 3 只，但它们是"低吸池"——当主线（机器人/量子）明天上午出现 3 家以上涨停时，在这 11 只里选回踩 5 日线不破的买，比追首板安全。</p><h2 id="s8">八、未来 1~2 个月（至 2027 年 1 月底）的炒作方向：机器人是唯一"有日历"的主线</h2>
+<p>把未来 6~8 周的催化排成日历，能看出一个规律：<b>机器人、商业航天、核聚变三条线都有明确的事件日期，半导体看海外财报，内需看政策会议，量子看海外安全标准</b>。有日历的方向才值得提前埋伏，没有日历的只能等情绪。</p>
+<div class="tablewrap"><table class="txt"><thead><tr><th>方向</th><th>当前身位（12-08）</th><th>催化剂与时间点</th><th>预期差在哪</th><th>节奏判断</th><th>证伪条件</th></tr></thead><tbody>
+<tr><td><b>人形机器人（主线）</b></td><td>25 只涨停（主标签）/ 27 只（多标签）、成交 127.5 亿、2 板 5 只、2 只新高；龙头宁波东力 12天6板、北特科技/华翔股份新高</td><td>① 特斯拉 12-04 股东大会马斯克定"2027Q4 量产 100 万台/年"（已落地，长期锚）；② 2027 年 1 月 CES 2027（拉斯维加斯，消费电子展期，具体日程待确认）；③ 1 月初特斯拉 Q4 交付与 Optimus 进展；④ 国内宇树、智元等一级市场融资/上市进度（待确认）</td><td>市场炒的是"整机概念"，真正的预期差在<b>零部件订单落地</b>：丝杠、减速器、灵巧手、关节模组的月度出货数据；今天涨停的丝杠/减速器/关节件（北特、华翔、新坐标、夏厦、恒而达、龙溪、光洋）就是这条逻辑的载体</td><td><b>延续，但会分化。</b>12 月中下旬看订单公告，1 月 CES 前是情绪高点，春节前（2027-01 下旬）易退潮。<b>只做有产能/订单的零部件，不做纯概念整机</b></td><td>连续 3 个交易日机器人涨停家数 &lt;5 家，且华翔/北特/新坐标三只中两只跌破 MA10</td></tr>
+<tr><td><b>商业航天 / 军工</b></td><td>10 只涨停（主标签）/ 13 只（多标签）、成交 52.4 亿、<b>全首板、无连板</b>；智明达 20cm 炸板 +16.19%</td><td>① 珠海航展 12-07~13（超 1100 家企业、歼-35A 进馆，进行中）；② 航天局 12-06《重复使用运载火箭标准体系》；③ 商飞 12-08 签 250 架（C919 210 架）；④ 12 月长征系列密集发射窗口（待确认具体日期）</td><td>预期差在<b>"航展订单/发射成功"能否变成 2027 年业绩</b>；今天涨停的多数是航天配套（航天电子、航天发展、航天动力、航发科技），估值弹性大但业绩兑现慢</td><td><b>航展期间（至 12-13）脉冲，会后大概率分歧回落。</b>真正的第二波要等"发射成功+订单公告"双催化</td><td>航展闭幕后 3 个交易日板块涨停家数归零，且中国卫星跌破 MA10</td></tr>
+<tr><td><b>半导体 / 存储 / 端侧 AI</b></td><td>半导体 8 只 + 算力硬件 11 只、合计 135.4 亿、<b>全首板无连板</b>；瑞芯微成交 39.8 亿</td><td>① 三星 Q4 DRAM 合约价再涨 20%（12-08）；② 美银看存储上行周期至 2030；③ 英伟达季报 12-09（周三）盘后；④ 海光深算四号本月发布；⑤ 2027 年 1 月 CES 端侧 AI 新品</td><td>预期差在<b>涨价能否传导到国内模组/主控/封测</b>；今天涨的是 SoC（瑞芯微）、功率（士兰微、华微）、存储主控（联芸）、连接（意华、创益通）</td><td><b>分歧最大的一条。</b>12-09 英伟达季报是分水岭：超预期则存储/算力再上台阶，不及预期则回踩 5~8% 后再走</td><td>DRAM 现货价连续两周回落，或半导体涨停家数连续 3 日 &lt;3 家</td></tr>
+<tr><td><b>核聚变 / 核电</b></td><td>6 只涨停、38.7 亿、全首板；景业智能 20cm 炸板 +18.38%</td><td>① ITER 首个 DSM 12-08 交付（河南日报）；② 2027 核聚变产业大会 2027-01-08 合肥；③ 国内 BEST/CRAFT 装置进展（待确认）</td><td>预期差在<b>超导磁体、包层、偏滤器等部件招标</b>；今天涨停的是材料端（西部材料、三祥新材、兰石重装、合锻智能、中国铀业、王子新材）</td><td><b>1 月大会前一周是主升窗口</b>，12 月是"低吸埋伏期"，不适合追高</td><td>大会延期或招标金额低于预期；西部超导跌破 MA20</td></tr>
+<tr><td><b>量子 / 网安</b></td><td>3 只涨停、42.0 亿、最高 4 连板（电科网安 7天5板）</td><td>① OpenAI/Anthropic 将后量子密码迁移提前至 2027H1（12-07 财闻）；② 格尔软件 6天5板、神州信息 3 板未破位</td><td>这是<b>纯事件驱动的老妖线</b>，没有业绩，靠"海外安全标准提前"讲故事；预期差不是基本面而是"资金还剩多少耐心"</td><td><b>分歧转退潮。</b>电科网安已 7天5板、换手 19.3%，二波尾声；量子链只剩下影子票（格尔软件、神州信息）做补涨</td><td>电科网安断板且次日不能反包，即可确认退潮</td></tr>
+<tr><td><b>内需消费（政策）</b></td><td>15 只涨停、85.3 亿（含玄学水产）；会稽山 2 板、西安饮食 5天3板</td><td>① 12-07 政治局会议"扩内需、稳楼市"；② 工信部等五部门 12-08 乳业 2030 目标；③ 中央经济工作会议（12 月中，具体日期待确认）</td><td>预期差在<b>具体补贴/消费券规模</b>，而不是口号；今天涨的多是低价百货、黄酒、乳业，属"政策脉冲+低价"</td><td><b>脉冲式，不连续。</b>会议落地前后各有一次冲高，但缺乏业绩，难成主线</td><td>会议通稿未提增量消费措施，或消费板块涨停家数回落至 5 家以下</td></tr>
+<tr><td><b>黄金</b></td><td>3 只涨停、19.3 亿；招金黄金、四川黄金、深中华A</td><td>① 央行连续 25 个月增持黄金；② 纽约金 3809.65（12-08 隔夜）；③ 12 月 FOMC（待确认）</td><td>预期差在<b>金价是否突破前高</b>；A 股黄金股跟金价但滞后，且今天涨停的是低价跟风（深中华A）</td><td><b>趋势型，不是短线型。</b>适合中线配置有矿的（招金、四川黄金），短线打板性价比低</td><td>纽约金跌破 3600 美元</td></tr>
+</tbody></table></div>
+<h3>8.1 时间轴：三个必须记住的窗口</h3>
+<ul>
+<li><b>12-09（周三）：英伟达季报</b>——决定半导体/算力是"再上台阶"还是"回踩 5~8%"。这是本周唯一的宏观级变量。</li>
+<li><b>12-07~13：珠海航展</b>——商业航天/军工的脉冲窗口，13 日闭幕后大概率分歧。</li>
+<li><b>12 月中：中央经济工作会议</b>（日期待确认）——内需、地产、消费的政策定调，是低位板块（消费/地产/光伏）的唯一翻身机会。</li>
+<li><b>2027-01-06~09：CES 2027</b>——机器人（尤其灵巧手、端侧 AI）的情绪高点，通常"会前涨、会中兑现"。</li>
+<li><b>2027-01-08：合肥核聚变产业大会</b>——核聚变链的主升窗口，会前一周布局、会中减仓。</li>
+</ul>
+<p class="note"><b>最可能成为下一阶段主线的方向：人形机器人。</b>理由不是今天涨得最多，而是它同时具备三件事——<b>产业逻辑可验证（特斯拉量产时间表 + 国内零部件订单）、有明确日历（CES 2027 与 1 月订单期）、今天已经形成广度（25 只涨停、成交 127.5 亿、2 板 5 只）</b>。其余方向要么没有连板（商业航天、半导体）、要么位置太高（量子）、要么缺乏业绩（消费）。</p><h2 id="s9">九、次日（2026-12-09）操作计划：仓位 4~5 成，做"主线 2 进 3 + 商业航天首板晋级 + 端侧 AI 低吸"</h2>
+<div class="verdict"><b>总仓位 4~5 成，分三块：</b>① 主线机器人 2 进 3（1.5 成）；② 商业航天/C919 首板晋级（1.5 成）；③ 端侧 AI / 算力连接低吸（1 成）；④ 机动打板额度 0.5~1 成。今日缩量 165 亿、创业板指仍在 MA5 下方，<b>不加到 6 成以上</b>；若早盘涨停家数不足 40 家，全部计划按"只低吸、不打板"执行。</div>
+
+<h3>9.1 主推与备选（价格均为 2026-12-08 收盘后计算）</h3>
+<div class="tablewrap"><table class="txt"><thead><tr><th>个股</th><th>方向 / 身份</th><th>买点</th><th>仓位</th><th>止损</th><th>不打 / 不买的条件</th></tr></thead><tbody>
+<tr><td><b>华翔股份 603112</b><br><span class="small">收 19.18 / 涨停 21.10</span></td><td>机器人零部件（主推 ①）<br>2 板 · 换手 7.3% · 封 0.40 亿 · 新高</td><td>低吸 18.90~19.50；打板 <b>21.10</b></td><td class="num">1.5 成</td><td class="num">17.80</td><td>竞价 &lt;18.00；或 2 进 3 时封单 &lt;0.2 亿（假封）</td></tr>
+<tr><td><b>博云新材 002297</b><br><span class="small">收 13.42 / 涨停 14.76</span></td><td>大飞机材料（主推 ②）<br>首板 · 换手 4.9% · 封 1.18 亿</td><td>低吸 13.10~13.45；打板 <b>14.76</b></td><td class="num">1.5 成</td><td class="num">12.60</td><td>商业航天 10:30 前涨停 &lt;3 家（催化未扩散）；或高开 &gt;6%</td></tr>
+<tr><td><b>瑞芯微 603893</b><br><span class="small">收 243.06 / MA5 228.36</span></td><td>端侧 AI SoC（主推 ③）<br>首板 · 封 1.79 亿 · 成交 39.8 亿</td><td>低吸 <b>228~232</b>（不追高）</td><td class="num">1 成</td><td class="num">218.10</td><td>英伟达季报不及预期导致半导体低开 &gt;3%；或直接高开 &gt;3% 则当日不做</td></tr>
+<tr><td><b>泰嘉股份 002843</b><br><span class="small">收 16.94 / 涨停 18.63</span></td><td>服务器电源+商业航天（备选）<br>缩量首板（量比 0.47）· 封 1.28 亿</td><td>低吸 16.30~16.60；打板 18.63（需封单 ≥0.5 亿）</td><td class="num">0.5~1 成</td><td class="num">15.60</td><td>封单 &lt;0.3 亿就封上；或成交放大到 6 亿以上（换手过度）</td></tr>
+<tr><td><b>意华股份 002897</b><br><span class="small">收 52.59 / MA5 50.74</span></td><td>铜缆高速连接（备选）<br>首板 · 换手 10.7% · 封 1.13 亿</td><td>低吸 <b>50.70~51.50</b></td><td class="num">0.5 成</td><td class="num">48.60</td><td>算力硬件 10:30 前 &lt;3 家涨停；或高开 &gt;4% 则不做</td></tr>
+<tr><td><b>电科网安 002268</b><br><span class="small">收 20.46 / 涨停 22.51</span></td><td>量子网安高度标（<b>只做弱转强</b>）<br>7天5板 · 换手 19.3% · 成交 31.3 亿</td><td>竞价 -3%~0% 且 9:35 前翻红，才打 <b>22.51</b></td><td class="num">≤1 成</td><td class="num">19.50</td><td>低开 &gt;4%；或 10:00 前不翻红；或竞价直接涨停（一致性太高，不接）</td></tr>
+</tbody></table></div>
+
+<h3>9.2 打板 / 接力执行章节（按顺序做，不做第二遍）</h3>
+<div class="chk">
+<h3>执行清单（2026-12-09）</h3>
+<ol>
+<li><b>9:15~9:25 竞价：先看三个数。</b>① 机器人链核心（拓普集团、三花智控、绿的谐波、北特科技）竞价是否翻红；② 昨日 13 只连板的竞价中位数（&gt;+2% 为强、&lt;0% 为弱）；③ 指数竞价（创业板指是否高开过 2335.84）。<b>三项里两项为弱 → 今天只做低吸，不打板。</b></li>
+<li><b>9:30~10:00 首板晋级：</b>条件 = 同板块 <b>10:30 前 ≥3 家涨停</b>。机器人链优先看华翔股份（21.10）、夏厦精密（69.38）、新坐标（48.18）；商业航天优先看博云新材（14.76）、航发科技（38.16）、西部材料（33.88）。<b>只打最先封板且封单/流通市值 ≥0.3% 的那一只。</b></li>
+<li><b>2 进 3（9 只 2 板）只打一只：</b>顺序 = 华翔股份 &gt; 夏厦精密 &gt; 新坐标 &gt; 天元智能；<b>放弃</b>西安饮食（一字买不到）、中央商场（量比 0.29）、绿康生化（换手 1.3%）、会稽山（黄酒非主线）、新疆火炬（8天5板老妖）。<b>若 10:00 前没有一只封单 ≥0.4 亿，则整个 2 进 3 放弃。</b></li>
+<li><b>高度接力（5 进 6）：</b>电科网安只在"弱转强"时做——低开 -3%~0%、9:35 前翻红、成交额同步放大到 1200 万/分钟以上；<b>高开 &gt;2% 一律不追</b>（7天5板的高位，一致高开就是出货窗口）。</li>
+<li><b>13:30~14:30 尾盘定仓：</b>14:30 若涨停家数仍 &gt;90 家且炸板率 &lt;20%，可把仓位从 4 成加到 5 成；若涨停家数掉到 60 家以下，<b>减到 2~3 成</b>，把追高的仓位砍掉。</li>
+<li><b>绝对不做：</b>一字板（西安饮食、鑫科材料）；换手 &gt;25% 的二波高标（东方海洋）；低价玄学（中央商场、深中华A、襄阳轴承——涨停但收在 MA5 下方）；炸板 &gt;3 次的反复票（高斯贝尔）。</li>
+</ol>
+</div>
+
+<h3>9.3 如果明天是"另一种盘面"（应对而不是预测）</h3>
+<ul>
+<li><b>情形 A：指数高开高走、涨停 &gt;120 家。</b>说明修复延续，主线 2 进 3 可以做到 2 只，仓位上限提到 5~6 成，但只加机器人链，不加玄学。</li>
+<li><b>情形 B：平开震荡、涨停 80~90 家。</b>最可能的情形。按 4 成执行：1 只 2 进 3 + 1 只低吸，其余不动，尾盘不加仓。</li>
+<li><b>情形 C：低开缩量、炸板率 &gt;25%。</b>立刻降为"只低吸 2 成"：瑞芯微 228、意华 50.70 挂单等，不成交就不做；当天不打任何板。</li>
+<li><b>情形 D：机器人链集体低开（拓普/三花/绿的谐波跌幅 &gt;2%）。</b>主线走坏，全部计划作废，<b>当天只观察不操作</b>，等次日再定。</li>
+</ul>
+<p class="note"><b>最可能成为下一阶段主线的方向仍是人形机器人</b>——所以打板额度 70% 留给机器人链（2 进 3 与首板晋级），30% 留给商业航天（航展 12-13 结束前的兑现窗口），半导体只做低吸、不做打板（大票打板胜率低）。</p><h2 id="s10">十、涨停板题材归类：108 只逐只三定，多标签 100% 覆盖</h2>
+<p>归类方法固定为三步，避免"看见名字就归类"：</p>
+<ol>
+<li><b>主营定产业</b>——按公司主营收入结构与申万行业定"产业归属"（例：华翔股份归"家电零部件/精密制造"，不归"家电"；光洋股份归"轴承"，不归"汽车零部件"）。</li>
+<li><b>催化定题材</b>——按当日涨停原因（同花顺 <code>reason_type</code>）+ 可查公告/新闻，确定它今天"因为什么涨"（例：博云新材因"商飞 12-08 签 250 架 C919 210 架"而涨，归"商业航天军工"，不归"新材料"）。</li>
+<li><b>盘口定身份</b>——用首封时间、换手率、封单金额、开板次数给身份标签（高度龙 / 换手龙 / 缩量首板 / 一字 / 无量板 / 巨量反包），这一列直接对应"能不能接力"。</li>
+</ol>
+<p class="note"><b>多标签规则：</b>一只股票允许挂多个题材标签（泰嘉股份 = 商业航天 + 服务器电源 + 锯切；华翔股份 = 机器人零部件 + 液冷；西部材料 = 可控核聚变 + 商业航天；华辰装备 = 机器人 + 工业母机），但<b>统计表按"主标签"去重，合计严格等于 108</b>；全量表保留多标签，便于查"一条线到底有几只"。口径：东财涨停池 <code>tc=108</code>，北交所 30cm 标的未纳入同花顺池统计。</p>
+<div class="tablewrap"><table><thead><tr><th>题材（主标签）</th><th>定性</th><th class="num">只数</th><th class="num">占比</th><th class="num">成交额</th><th class="num">占涨停成交</th><th class="num">连板数</th><th>代表股与身位</th><th>一句话</th></tr></thead><tbody><tr><td>机器人</td><td><span class="badge b-hi">主线</span></td><td class="num">25</td><td class="num">23.1%</td><td class="num">127.5 亿</td><td class="num">21.1%</td><td class="num">5</td><td class="txt">华翔股份 2天2板、新坐标 2天2板、新疆火炬 8天5板</td><td class="txt">广度＋成交额双第一，2 板梯队 5 只</td></tr><tr><td>消费农业</td><td><span class="badge b-grey">支线</span></td><td class="num">15</td><td class="num">13.9%</td><td class="num">85.3 亿</td><td class="num">14.1%</td><td class="num">4</td><td class="txt">会稽山 2天2板、中央商场 2天2板、西安饮食 5天3板</td><td class="txt">内需政策驱动，低价＋玄学混杂</td></tr><tr><td>半导体</td><td><span class="badge b-grey">支线</span></td><td class="num">8</td><td class="num">7.4%</td><td class="num">72.6 亿</td><td class="num">12.0%</td><td class="num">0</td><td class="txt">瑞芯微 首板、士兰微 首板、华微电子 首板</td><td class="txt">存储涨价催化，全首板</td></tr><tr><td>算力硬件</td><td><span class="badge b-grey">支线</span></td><td class="num">11</td><td class="num">10.2%</td><td class="num">62.8 亿</td><td class="num">10.4%</td><td class="num">0</td><td class="txt">利欧股份 4天2板、川润股份 首板、意华股份 首板</td><td class="txt">铜连接/液冷/IDC，全首板</td></tr><tr><td>商业航天军工</td><td><span class="badge b-mid">支线·新</span></td><td class="num">10</td><td class="num">9.3%</td><td class="num">52.4 亿</td><td class="num">8.7%</td><td class="num">0</td><td class="txt">航天电子 首板、航天发展 首板、航天动力 首板</td><td class="txt">航展＋C919 订单，首板集群</td></tr><tr><td>量子/网安</td><td><span class="badge b-mid">高度线</span></td><td class="num">3</td><td class="num">2.8%</td><td class="num">42.0 亿</td><td class="num">6.9%</td><td class="num">3</td><td class="txt">电科网安 7天5板、华立股份 3天3板、长虹美菱 3天3板</td><td class="txt">情绪最高标所在，3 板以上</td></tr><tr><td>核聚变核电</td><td><span class="badge b-mid">支线·新</span></td><td class="num">6</td><td class="num">5.6%</td><td class="num">38.7 亿</td><td class="num">6.4%</td><td class="num">0</td><td class="txt">西部材料 首板、合锻智能 首板、中国铀业 首板</td><td class="txt">ITER 交付＋1 月大会</td></tr><tr><td>医药</td><td><span class="badge b-grey">散点</span></td><td class="num">3</td><td class="num">2.8%</td><td class="num">22.4 亿</td><td class="num">3.7%</td><td class="num">0</td><td class="txt">哈药股份 首板、北大医药 4天2板、奥精医疗 首板</td><td class="txt">无板块效应</td></tr><tr><td>黄金</td><td><span class="badge b-grey">散点</span></td><td class="num">3</td><td class="num">2.8%</td><td class="num">19.3 亿</td><td class="num">3.2%</td><td class="num">0</td><td class="txt">招金黄金 首板、四川黄金 首板、深中华A 首板</td><td class="txt">金价高位，低价补涨</td></tr><tr><td>光伏风电</td><td><span class="badge b-grey">散点</span></td><td class="num">4</td><td class="num">3.7%</td><td class="num">10.5 亿</td><td class="num">1.7%</td><td class="num">0</td><td class="txt">天顺风能 首板、上海艾录 首板、金辰股份 首板</td><td class="txt">低位修复</td></tr><tr><td>地产基建</td><td><span class="badge b-grey">散点</span></td><td class="num">6</td><td class="num">5.6%</td><td class="num">8.2 亿</td><td class="num">1.4%</td><td class="num">0</td><td class="txt">合肥城建 首板、黑牡丹 首板、卧龙新能 首板</td><td class="txt">政策脉冲，盘子小</td></tr><tr><td>消费电子</td><td><span class="badge b-grey">散点</span></td><td class="num">2</td><td class="num">1.9%</td><td class="num">8.0 亿</td><td class="num">1.3%</td><td class="num">1</td><td class="txt">捷荣技术 3天3板、国光电器 首板</td><td class="txt">华为/折叠屏余温</td></tr><tr><td>其他</td><td><span class="badge b-grey">散点</span></td><td class="num">12</td><td class="num">11.1%</td><td class="num">55.6 亿</td><td class="num">9.2%</td><td class="num">0</td><td class="txt">江淮汽车 首板、风语筑 首板、西昌电力 首板</td><td class="txt">电网/教育/汽车/材料</td></tr><tr><td><b>合计</b></td><td></td><td class="num"><b>108</b></td><td class="num">100%</td><td class="num"><b>605.2 亿</b></td><td class="num">100%</td><td class="num">13</td><td class="txt">—</td><td class="txt">成交额占两市 3.9%</td></tr></tbody></table></div>
+<p>读表要点：<b>机器人 25 只、成交 127.5 亿，只数与成交额双第一</b>；消费农业 15 只但成交只有 85.3 亿、且 4 只连板里 3 只是低价/玄学；半导体 8 只却做出 72.6 亿成交，是"大票带量、无高度"的典型；量子/网安只有 3 只，却包住了全市场最高身位（电科网安 4 连板）。<b>只数多不等于主线，成交额与高度才决定谁是真龙。</b></p>
+<h3>10.1 全量 108 只（按连板数、再按首封时间排序）</h3>
+<div class="tablewrap"><table class="txt"><thead><tr><th>代码</th><th>名称</th><th>连板</th><th>主营</th><th>题材标签（多标签）</th><th>盘口身份</th><th class="num">首封</th><th class="num">换手%</th><th class="num">封单亿</th><th class="num">成交亿</th></tr></thead><tbody><tr><td>002268</td><td>电科网安</td><td>7天5板</td><td>网络安全/密码</td><td class="txt">抗量子密码·卫星安全·央企</td><td class="txt">高度龙 5板</td><td class="num">14:20</td><td class="num">19.3</td><td class="num">1.22</td><td class="num">31.27</td></tr><tr><td>002855</td><td>捷荣技术</td><td>3天3板</td><td>消费电子结构件</td><td class="txt">折叠屏·华为·消费电子</td><td class="txt">3板 换手龙</td><td class="num">09:30</td><td class="num">14.5</td><td class="num">0.23</td><td class="num">4.97</td></tr><tr><td>603038</td><td>华立股份</td><td>3天3板</td><td>装饰板材</td><td class="txt">量子科技·华为·智慧水务</td><td class="txt">3板 换手</td><td class="num">09:31</td><td class="num">14.3</td><td class="num">0.62</td><td class="num">6.00</td></tr><tr><td>000521</td><td>长虹美菱</td><td>3天3板</td><td>白色家电</td><td class="txt">量子科技·家电·增持</td><td class="txt">3板 缩量</td><td class="num">09:31</td><td class="num">9.2</td><td class="num">1.47</td><td class="num">4.74</td></tr><tr><td>000721</td><td>西安饮食</td><td>5天3板</td><td>餐饮</td><td class="txt">国改·资产出售·老字号</td><td class="txt">一字 2板(5天3板)</td><td class="num">09:25</td><td class="num">1.7</td><td class="num">1.21</td><td class="num">0.60</td></tr><tr><td>600280</td><td>中央商场</td><td>2天2板</td><td>百货零售</td><td class="txt">零售·罗森·剥离亏损</td><td class="txt">低价 2板(10天5板)</td><td class="num">09:30</td><td class="num">5.3</td><td class="num">0.74</td><td class="num">2.07</td></tr><tr><td>002868</td><td>绿康生化</td><td>2天2板</td><td>兽药</td><td class="txt">出售资产·合成生物·土地收储</td><td class="txt">2板 无量</td><td class="num">09:30</td><td class="num">1.3</td><td class="num">0.55</td><td class="num">0.28</td></tr><tr><td>601579</td><td>会稽山</td><td>2天2板</td><td>黄酒</td><td class="txt">黄酒·兰亭·内需</td><td class="txt">2板 换手</td><td class="num">09:33</td><td class="num">10.6</td><td class="num">0.63</td><td class="num">12.14</td></tr><tr><td>603273</td><td>天元智能</td><td>2天2板</td><td>蒸压加气装备</td><td class="txt">机器人集成·半导体阀门·并购</td><td class="txt">2板</td><td class="num">09:36</td><td class="num">3.0</td><td class="num">0.26</td><td class="num">0.88</td></tr><tr><td>603080</td><td>新疆火炬</td><td>8天5板</td><td>燃气</td><td class="txt">滚珠丝杠·燃气·股权转让</td><td class="txt">老妖 2板(8天5板)</td><td class="num">10:53</td><td class="num">11.4</td><td class="num">0.44</td><td class="num">3.65</td></tr><tr><td>603112</td><td>华翔股份</td><td>2天2板</td><td>压缩机零部件</td><td class="txt">机器人零部件·液冷·新高</td><td class="txt">2板 新高</td><td class="num">11:02</td><td class="num">7.3</td><td class="num">0.40</td><td class="num">7.23</td></tr><tr><td>603040</td><td>新坐标</td><td>2天2板</td><td>汽车零部件</td><td class="txt">机器人丝杠·冷精锻</td><td class="txt">2板(12天6板)</td><td class="num">11:14</td><td class="num">5.9</td><td class="num">0.10</td><td class="num">4.80</td></tr><tr><td>001306</td><td>夏厦精密</td><td>2天2板</td><td>小模数齿轮</td><td class="txt">人形机器人·丝杠模组</td><td class="txt">2板 封单薄</td><td class="num">14:35</td><td class="num">5.9</td><td class="num">0.02</td><td class="num">2.16</td></tr><tr><td>600255</td><td>鑫科材料</td><td>首板</td><td>铜合金</td><td class="txt">高速铜连接·铜合金·国改</td><td class="txt">一字首板</td><td class="num">09:25</td><td class="num">2.1</td><td class="num">0.63</td><td class="num">1.07</td></tr><tr><td>002692</td><td>远程股份</td><td>首板</td><td>电线电缆</td><td class="txt">收购中复碳芯·电网·国资</td><td class="txt">T字首板</td><td class="num">09:30</td><td class="num">1.0</td><td class="num">0.36</td><td class="num">0.26</td></tr><tr><td>603316</td><td>诚邦股份</td><td>首板</td><td>半导体存储</td><td class="txt">企业级SSD·嵌入式存储</td><td class="txt">首板</td><td class="num">09:30</td><td class="num">1.5</td><td class="num">0.64</td><td class="num">0.41</td></tr><tr><td>000716</td><td>黑芝麻</td><td>首板</td><td>食品</td><td class="txt">黑色食养·广西国资</td><td class="txt">反包(7天4板)</td><td class="num">09:31</td><td class="num">10.2</td><td class="num">0.55</td><td class="num">4.48</td></tr><tr><td>605388</td><td>均瑶健康</td><td>首板</td><td>益生菌</td><td class="txt">益生菌·乳业政策·出海</td><td class="txt">首板</td><td class="num">09:31</td><td class="num">1.4</td><td class="num">0.28</td><td class="num">0.47</td></tr><tr><td>603098</td><td>森特股份</td><td>首板</td><td>屋顶工程</td><td class="txt">BIPV·光储充·增持</td><td class="txt">首板</td><td class="num">09:32</td><td class="num">0.6</td><td class="num">0.52</td><td class="num">0.34</td></tr><tr><td>002467</td><td>二六三</td><td>首板</td><td>通信服务</td><td class="txt">海缆·数据中心·网安</td><td class="txt">首板</td><td class="num">09:32</td><td class="num">4.0</td><td class="num">0.83</td><td class="num">2.48</td></tr><tr><td>002843</td><td>泰嘉股份</td><td>首板</td><td>锯切工具</td><td class="txt">商业航天·服务器电源·回购</td><td class="txt">缩量首板</td><td class="num">09:33</td><td class="num">5.7</td><td class="num">1.28</td><td class="num">2.37</td></tr><tr><td>002786</td><td>银宝山新</td><td>首板</td><td>模具</td><td class="txt">半导体装备·汽车模具·汇金</td><td class="txt">首板</td><td class="num">09:34</td><td class="num">1.1</td><td class="num">0.77</td><td class="num">0.34</td></tr><tr><td>605179</td><td>一鸣食品</td><td>首板</td><td>乳品</td><td class="txt">乳业政策·低温奶·烘焙</td><td class="txt">首板</td><td class="num">09:34</td><td class="num">5.6</td><td class="num">0.32</td><td class="num">4.30</td></tr><tr><td>000525</td><td>红太阳</td><td>6天4板</td><td>农药</td><td class="txt">合成生物·吡啶碱·农药</td><td class="txt">反包(6天4板)</td><td class="num">09:37</td><td class="num">12.4</td><td class="num">0.69</td><td class="num">7.61</td></tr><tr><td>002086</td><td>东方海洋</td><td>5天3板</td><td>海水养殖</td><td class="txt">海洋养殖·大健康·羊字辈</td><td class="txt">巨量反包(13天7板)</td><td class="num">09:38</td><td class="num">32.9</td><td class="num">2.24</td><td class="num">29.94</td></tr><tr><td>600505</td><td>西昌电力</td><td>首板</td><td>水电</td><td class="txt">水电·光伏·央企</td><td class="txt">反包(6天3板)</td><td class="num">09:39</td><td class="num">13.9</td><td class="num">0.03</td><td class="num">5.47</td></tr><tr><td>603803</td><td>瑞斯康达</td><td>首板</td><td>通信设备</td><td class="txt">智算交换机·CPO·光网络</td><td class="txt">首板</td><td class="num">09:41</td><td class="num">4.6</td><td class="num">0.62</td><td class="num">1.72</td></tr><tr><td>002131</td><td>利欧股份</td><td>4天2板</td><td>泵业</td><td class="txt">液冷泵·AI营销·回购</td><td class="txt">反包(4天2板)</td><td class="num">09:42</td><td class="num">7.9</td><td class="num">3.72</td><td class="num">20.88</td></tr><tr><td>600391</td><td>航发科技</td><td>首板</td><td>航空发动机</td><td class="txt">航发·外贸转包·国改</td><td class="txt">首板</td><td class="num">09:44</td><td class="num">3.5</td><td class="num">0.66</td><td class="num">3.93</td></tr><tr><td>300991</td><td>创益通</td><td>首板</td><td>连接器</td><td class="txt">高速连接·存储互连</td><td class="txt">20cm首板</td><td class="num">09:44</td><td class="num">8.4</td><td class="num">0.84</td><td class="num">2.09</td></tr><tr><td>002897</td><td>意华股份</td><td>首板</td><td>连接器</td><td class="txt">铜缆高速连接·液冷</td><td class="txt">首板</td><td class="num">09:45</td><td class="num">10.7</td><td class="num">1.13</td><td class="num">10.07</td></tr><tr><td>600467</td><td>好当家</td><td>首板</td><td>海参</td><td class="txt">水产·预制菜</td><td class="txt">首板 炸4次</td><td class="num">09:45</td><td class="num">20.8</td><td class="num">0.38</td><td class="num">9.78</td></tr><tr><td>603360</td><td>百傲化学</td><td>首板</td><td>杀菌剂</td><td class="txt">半导体设备·回购</td><td class="txt">首板</td><td class="num">09:46</td><td class="num">4.2</td><td class="num">0.47</td><td class="num">3.00</td></tr><tr><td>000889</td><td>中嘉博创</td><td>首板</td><td>通信运维</td><td class="txt">算力销售·华为·网维</td><td class="txt">首板</td><td class="num">09:48</td><td class="num">14.7</td><td class="num">0.83</td><td class="num">5.04</td></tr><tr><td>301062</td><td>上海艾录</td><td>首板</td><td>包装</td><td class="txt">光伏边框·包装·收购</td><td class="txt">20cm首板</td><td class="num">09:49</td><td class="num">8.4</td><td class="num">0.14</td><td class="num">2.38</td></tr><tr><td>002272</td><td>川润股份</td><td>首板</td><td>液压润滑</td><td class="txt">算力液冷·华为</td><td class="txt">首板</td><td class="num">09:50</td><td class="num">18.6</td><td class="num">0.54</td><td class="num">10.76</td></tr><tr><td>000017</td><td>深中华A</td><td>首板</td><td>珠宝</td><td class="txt">黄金珠宝·低价</td><td class="txt">首板</td><td class="num">09:50</td><td class="num">6.3</td><td class="num">0.39</td><td class="num">1.52</td></tr><tr><td>002331</td><td>皖通科技</td><td>首板</td><td>智慧交通</td><td class="txt">华为昇腾·智慧交通</td><td class="txt">首板</td><td class="num">09:51</td><td class="num">5.9</td><td class="num">0.62</td><td class="num">1.73</td></tr><tr><td>603169</td><td>兰石重装</td><td>4天3板</td><td>压力容器</td><td class="txt">可控核聚变·核氢储·甘肃国资</td><td class="txt">反包(4天3板)</td><td class="num">09:52</td><td class="num">5.6</td><td class="num">0.54</td><td class="num">4.26</td></tr><tr><td>002456</td><td>欧菲光</td><td>首板</td><td>光学</td><td class="txt">机器视觉·人形机器人</td><td class="txt">首板</td><td class="num">09:54</td><td class="num">4.2</td><td class="num">1.90</td><td class="num">7.71</td></tr><tr><td>000668</td><td>荣丰控股</td><td>4天2板</td><td>地产</td><td class="txt">跨境物流·控制权变更·地产</td><td class="txt">反包(4天2板)</td><td class="num">09:54</td><td class="num">2.9</td><td class="num">0.73</td><td class="num">0.54</td></tr><tr><td>002297</td><td>博云新材</td><td>首板</td><td>航空材料</td><td class="txt">大飞机·C919订单·硬质合金</td><td class="txt">首板</td><td class="num">09:57</td><td class="num">4.9</td><td class="num">1.18</td><td class="num">3.62</td></tr><tr><td>300695</td><td>兆丰股份</td><td>首板</td><td>轮毂轴承</td><td class="txt">人形机器人·丝杠</td><td class="txt">20cm首板</td><td class="num">10:00</td><td class="num">6.2</td><td class="num">0.42</td><td class="num">4.10</td></tr><tr><td>603466</td><td>风语筑</td><td>首板</td><td>数字展陈</td><td class="txt">物理AI·空间计算·AI影游</td><td class="txt">首板</td><td class="num">10:01</td><td class="num">15.6</td><td class="num">0.54</td><td class="num">14.36</td></tr><tr><td>002338</td><td>奥普光电</td><td>首板</td><td>光电测控</td><td class="txt">长春光机所·光栅传感器·机器人</td><td class="txt">首板</td><td class="num">10:01</td><td class="num">3.4</td><td class="num">0.59</td><td class="num">3.25</td></tr><tr><td>300696</td><td>爱乐达</td><td>首板</td><td>航空零部件</td><td class="txt">大飞机·低空经济</td><td class="txt">20cm首板</td><td class="num">10:02</td><td class="num">6.2</td><td class="num">0.22</td><td class="num">2.56</td></tr><tr><td>001337</td><td>四川黄金</td><td>首板</td><td>黄金采选</td><td class="txt">黄金·金铜矿·四川国资</td><td class="txt">首板</td><td class="num">10:06</td><td class="num">3.7</td><td class="num">0.53</td><td class="num">5.56</td></tr><tr><td>603051</td><td>鹿山新材</td><td>首板</td><td>功能材料</td><td class="txt">电子皮肤·人形机器人·太空光伏</td><td class="txt">反包(12天6板)</td><td class="num">10:07</td><td class="num">8.0</td><td class="num">0.67</td><td class="num">3.31</td></tr><tr><td>603011</td><td>合锻智能</td><td>首板</td><td>锻压设备</td><td class="txt">核聚变·PCB层压机</td><td class="txt">首板</td><td class="num">10:12</td><td class="num">8.0</td><td class="num">0.76</td><td class="num">7.02</td></tr><tr><td>600510</td><td>黑牡丹</td><td>首板</td><td>地产</td><td class="txt">地产政策·牛仔布·国改</td><td class="txt">首板</td><td class="num">10:16</td><td class="num">1.7</td><td class="num">0.12</td><td class="num">1.38</td></tr><tr><td>603990</td><td>麦迪科技</td><td>首板</td><td>医疗信息化</td><td class="txt">康养机器人·华为昇腾·控制权变更</td><td class="txt">首板</td><td class="num">10:22</td><td class="num">5.9</td><td class="num">0.33</td><td class="num">3.46</td></tr><tr><td>603663</td><td>三祥新材</td><td>首板</td><td>锆系材料</td><td class="txt">锆铪分离·核级海绵锆</td><td class="txt">首板</td><td class="num">10:31</td><td class="num">2.7</td><td class="num">1.01</td><td class="num">4.62</td></tr><tr><td>603001</td><td>奥康国际</td><td>首板</td><td>皮鞋</td><td class="txt">协议转让·跨境电商</td><td class="txt">首板</td><td class="num">10:32</td><td class="num">4.3</td><td class="num">0.46</td><td class="num">1.56</td></tr><tr><td>001280</td><td>中国铀业</td><td>首板</td><td>天然铀</td><td class="txt">铀矿·核电·国改</td><td class="txt">首板</td><td class="num">10:32</td><td class="num">2.1</td><td class="num">0.76</td><td class="num">6.43</td></tr><tr><td>603036</td><td>如通股份</td><td>首板</td><td>油气装备</td><td class="txt">油气钻采·专精特新·轨交</td><td class="txt">首板</td><td class="num">10:33</td><td class="num">4.5</td><td class="num">0.46</td><td class="num">1.38</td></tr><tr><td>002735</td><td>王子新材</td><td>首板</td><td>包装</td><td class="txt">可控核聚变·薄膜电容·军工</td><td class="txt">首板</td><td class="num">10:33</td><td class="num">15.8</td><td class="num">0.54</td><td class="num">4.45</td></tr><tr><td>600418</td><td>江淮汽车</td><td>首板</td><td>整车</td><td class="txt">尊界·华为·国改</td><td class="txt">首板</td><td class="num">10:33</td><td class="num">5.0</td><td class="num">1.50</td><td class="num">20.50</td></tr><tr><td>603178</td><td>圣龙股份</td><td>首板</td><td>汽车零部件</td><td class="txt">机器人关节·液冷油泵</td><td class="txt">首板</td><td class="num">10:36</td><td class="num">4.2</td><td class="num">0.56</td><td class="num">1.37</td></tr><tr><td>000506</td><td>招金黄金</td><td>首板</td><td>黄金</td><td class="txt">黄金·斐济金矿·三季报</td><td class="txt">首板</td><td class="num">10:38</td><td class="num">9.2</td><td class="num">0.14</td><td class="num">12.20</td></tr><tr><td>000526</td><td>学大教育</td><td>首板</td><td>教育</td><td class="txt">回购·AI应用</td><td class="txt">首板</td><td class="num">10:45</td><td class="num">5.4</td><td class="num">0.21</td><td class="num">2.08</td></tr><tr><td>600708</td><td>光明地产</td><td>首板</td><td>地产</td><td class="txt">上海国资·存量去化</td><td class="txt">首板</td><td class="num">10:45</td><td class="num">1.7</td><td class="num">0.07</td><td class="num">0.80</td></tr><tr><td>688613</td><td>奥精医疗</td><td>首板</td><td>人工骨</td><td class="txt">医疗器械·口腔种植</td><td class="txt">20cm首板</td><td class="num">10:46</td><td class="num">15.2</td><td class="num">0.29</td><td class="num">1.35</td></tr><tr><td>600664</td><td>哈药股份</td><td>首板</td><td>医药</td><td class="txt">创新药·三季报</td><td class="txt">首板</td><td class="num">10:54</td><td class="num">14.6</td><td class="num">0.86</td><td class="num">18.38</td></tr><tr><td>605122</td><td>四方新材</td><td>首板</td><td>混凝土</td><td class="txt">装配式·重庆基建</td><td class="txt">首板</td><td class="num">10:54</td><td class="num">5.1</td><td class="num">0.25</td><td class="num">0.97</td></tr><tr><td>600838</td><td>上海九百</td><td>首板</td><td>百货</td><td class="txt">零售·上海国资</td><td class="txt">首板</td><td class="num">10:56</td><td class="num">12.4</td><td class="num">0.54</td><td class="num">4.43</td></tr><tr><td>002069</td><td>獐子岛</td><td>4天2板</td><td>水产</td><td class="txt">海洋牧场·国改·羊字辈</td><td class="txt">反包(4天2板)</td><td class="num">10:58</td><td class="num">11.0</td><td class="num">0.75</td><td class="num">3.14</td></tr><tr><td>603009</td><td>北特科技</td><td>首板</td><td>转向器</td><td class="txt">机器人丝杠·昆山投产·新高</td><td class="txt">缩量首板</td><td class="num">10:58</td><td class="num">4.8</td><td class="num">1.54</td><td class="num">10.73</td></tr><tr><td>603068</td><td>博通集成</td><td>首板</td><td>无线芯片</td><td class="txt">端侧AI·AIoT</td><td class="txt">首板</td><td class="num">11:01</td><td class="num">4.3</td><td class="num">0.32</td><td class="num">2.04</td></tr><tr><td>603893</td><td>瑞芯微</td><td>首板</td><td>SoC</td><td class="txt">端侧AI·协处理器</td><td class="txt">首板 大票</td><td class="num">11:01</td><td class="num">4.1</td><td class="num">1.79</td><td class="num">39.78</td></tr><tr><td>600592</td><td>龙溪股份</td><td>首板</td><td>关节轴承</td><td class="txt">人形机器人·智元·国改</td><td class="txt">首板</td><td class="num">11:02</td><td class="num">3.1</td><td class="num">0.40</td><td class="num">1.74</td></tr><tr><td>000678</td><td>襄阳轴承</td><td>首板</td><td>轴承</td><td class="txt">机器人轴承·湖北国资·羊字辈</td><td class="txt">首板 破5日</td><td class="num">11:03</td><td class="num">16.3</td><td class="num">1.26</td><td class="num">12.62</td></tr><tr><td>002708</td><td>光洋股份</td><td>首板</td><td>轴承</td><td class="txt">机器人轴承·关节模组·黄山国资</td><td class="txt">首板</td><td class="num">11:03</td><td class="num">12.2</td><td class="num">0.86</td><td class="num">18.41</td></tr><tr><td>603978</td><td>深圳新星</td><td>首板</td><td>铝晶粒细化剂</td><td class="txt">商业航天·铝钛硼·股权激励</td><td class="txt">首板</td><td class="num">11:10</td><td class="num">3.0</td><td class="num">0.11</td><td class="num">1.17</td></tr><tr><td>688787</td><td>海天瑞声</td><td>首板</td><td>AI训练数据</td><td class="txt">具身智能数据·AI数据</td><td class="txt">20cm首板</td><td class="num">11:11</td><td class="num">10.6</td><td class="num">0.84</td><td class="num">6.54</td></tr><tr><td>002819</td><td>东方中科</td><td>首板</td><td>测试仪器</td><td class="txt">具身智能测试·半导体测试·量子</td><td class="txt">首板</td><td class="num">11:15</td><td class="num">5.3</td><td class="num">0.10</td><td class="num">2.58</td></tr><tr><td>002955</td><td>鸿合科技</td><td>首板</td><td>交互显示</td><td class="txt">车载显示·AI教育</td><td class="txt">首板</td><td class="num">11:17</td><td class="num">4.7</td><td class="num">0.41</td><td class="num">2.82</td></tr><tr><td>002531</td><td>天顺风能</td><td>首板</td><td>风电</td><td class="txt">海工订单·实控人解除留置</td><td class="txt">首板</td><td class="num">11:17</td><td class="num">6.0</td><td class="num">0.78</td><td class="num">5.78</td></tr><tr><td>002997</td><td>瑞鹄模具</td><td>首板</td><td>模具</td><td class="txt">机器人·轻量化</td><td class="txt">首板</td><td class="num">11:19</td><td class="num">3.0</td><td class="num">0.13</td><td class="num">1.44</td></tr><tr><td>002849</td><td>威星智能</td><td>首板</td><td>燃气表</td><td class="txt">星闪·超声波表</td><td class="txt">首板</td><td class="num">11:20</td><td class="num">3.5</td><td class="num">0.02</td><td class="num">1.05</td></tr><tr><td>002149</td><td>西部材料</td><td>首板</td><td>稀有金属</td><td class="txt">可控核聚变·商业航天</td><td class="txt">首板</td><td class="num">11:21</td><td class="num">8.2</td><td class="num">1.21</td><td class="num">11.92</td></tr><tr><td>600173</td><td>卧龙新能</td><td>首板</td><td>地产转新能源</td><td class="txt">风光储氢·储能并网</td><td class="txt">首板</td><td class="num">11:21</td><td class="num">3.0</td><td class="num">0.20</td><td class="num">0.98</td></tr><tr><td>002045</td><td>国光电器</td><td>首板</td><td>声学</td><td class="txt">AI眼镜·声学模组</td><td class="txt">首板</td><td class="num">11:24</td><td class="num">6.1</td><td class="num">0.80</td><td class="num">3.03</td></tr><tr><td>600460</td><td>士兰微</td><td>首板</td><td>功率半导体</td><td class="txt">车规·碳化硅·12英寸</td><td class="txt">首板 大票</td><td class="num">11:28</td><td class="num">2.6</td><td class="num">1.41</td><td class="num">10.03</td></tr><tr><td>600360</td><td>华微电子</td><td>首板</td><td>功率半导体</td><td class="txt">车规IGBT·国资入主</td><td class="txt">首板</td><td class="num">11:28</td><td class="num">10.3</td><td class="num">0.26</td><td class="num">9.29</td></tr><tr><td>600162</td><td>香江控股</td><td>首板</td><td>商贸/IDC</td><td class="txt">数据中心·算力运维</td><td class="txt">首板</td><td class="num">13:00</td><td class="num">3.9</td><td class="num">0.46</td><td class="num">4.40</td></tr><tr><td>600990</td><td>四创电子</td><td>首板</td><td>雷达</td><td class="txt">低空经济·商业航天·核聚变</td><td class="txt">首板</td><td class="num">13:02</td><td class="num">3.1</td><td class="num">0.26</td><td class="num">1.32</td></tr><tr><td>300809</td><td>华辰装备</td><td>首板</td><td>磨床</td><td class="txt">人形机器人·工业母机·光刻</td><td class="txt">20cm首板</td><td class="num">13:06</td><td class="num">10.3</td><td class="num">0.51</td><td class="num">3.09</td></tr><tr><td>002164</td><td>宁波东力</td><td>首板</td><td>减速器</td><td class="txt">精密减速器·尼得科·人形机器人</td><td class="txt">反包(12天6板)</td><td class="num">13:12</td><td class="num">17.7</td><td class="num">0.13</td><td class="num">20.27</td></tr><tr><td>603897</td><td>长城科技</td><td>首板</td><td>电磁线</td><td class="txt">机器人应用·三季报</td><td class="txt">首板</td><td class="num">13:14</td><td class="num">4.3</td><td class="num">0.21</td><td class="num">2.20</td></tr><tr><td>002811</td><td>郑中设计</td><td>首板</td><td>室内设计</td><td class="txt">AI应用·芯片</td><td class="txt">首板</td><td class="num">13:29</td><td class="num">7.3</td><td class="num">0.50</td><td class="num">2.63</td></tr><tr><td>301226</td><td>祥明智能</td><td>首板</td><td>微特电机</td><td class="txt">机器人关节模组·无框电机·商业航天</td><td class="txt">20cm首板</td><td class="num">13:36</td><td class="num">4.9</td><td class="num">0.11</td><td class="num">1.52</td></tr><tr><td>002696</td><td>百洋股份</td><td>首板</td><td>水产饲料</td><td class="txt">水产加工·青岛国资·羊字辈</td><td class="txt">首板</td><td class="num">13:38</td><td class="num">16.4</td><td class="num">0.55</td><td class="num">3.63</td></tr><tr><td>002899</td><td>英派斯</td><td>首板</td><td>健身器材</td><td class="txt">AI眼镜·航天员锻炼</td><td class="txt">首板</td><td class="num">13:39</td><td class="num">4.8</td><td class="num">0.12</td><td class="num">1.20</td></tr><tr><td>002123</td><td>梦网科技</td><td>首板</td><td>云通信</td><td class="txt">重载无人机·算力租赁</td><td class="txt">首板</td><td class="num">13:41</td><td class="num">4.8</td><td class="num">0.26</td><td class="num">2.52</td></tr><tr><td>002208</td><td>合肥城建</td><td>首板</td><td>地产</td><td class="txt">长鑫科技·合肥国资</td><td class="txt">首板</td><td class="num">13:42</td><td class="num">6.0</td><td class="num">0.29</td><td class="num">3.54</td></tr><tr><td>603396</td><td>金辰股份</td><td>首板</td><td>光伏设备</td><td class="txt">钙钛矿叠层·回购</td><td class="txt">首板</td><td class="num">13:49</td><td class="num">5.8</td><td class="num">0.31</td><td class="num">2.00</td></tr><tr><td>000547</td><td>航天发展</td><td>首板</td><td>军工信息化</td><td class="txt">商业航天·军工信息·央企</td><td class="txt">首板</td><td class="num">13:50</td><td class="num">7.6</td><td class="num">0.71</td><td class="num">13.16</td></tr><tr><td>600835</td><td>上海机电</td><td>首板</td><td>电梯/减速器</td><td class="txt">人形机器人·减速器·上海国资</td><td class="txt">首板</td><td class="num">13:53</td><td class="num">1.8</td><td class="num">0.31</td><td class="num">2.34</td></tr><tr><td>600712</td><td>南宁百货</td><td>首板</td><td>百货</td><td class="txt">平陆运河·老字号</td><td class="txt">首板</td><td class="num">13:55</td><td class="num">5.3</td><td class="num">0.22</td><td class="num">1.26</td></tr><tr><td>001223</td><td>欧克科技</td><td>4天2板</td><td>生活用纸设备</td><td class="txt">PCB设备·PI膜</td><td class="txt">反包(4天2板)</td><td class="num">13:58</td><td class="num">3.4</td><td class="num">0.21</td><td class="num">0.81</td></tr><tr><td>001282</td><td>三联锻造</td><td>首板</td><td>锻件</td><td class="txt">人形机器人·可转债获批</td><td class="txt">首板</td><td class="num">14:18</td><td class="num">4.5</td><td class="num">0.17</td><td class="num">1.07</td></tr><tr><td>000788</td><td>北大医药</td><td>4天2板</td><td>医药</td><td class="txt">创新药·实控人变更</td><td class="txt">反包(4天2板)</td><td class="num">14:18</td><td class="num">8.1</td><td class="num">0.25</td><td class="num">2.64</td></tr><tr><td>603270</td><td>金帝股份</td><td>首板</td><td>轴承保持架</td><td class="txt">人形机器人·液冷散热</td><td class="txt">首板</td><td class="num">14:19</td><td class="num">9.8</td><td class="num">0.39</td><td class="num">2.83</td></tr><tr><td>688449</td><td>联芸科技</td><td>首板</td><td>存储主控</td><td class="txt">企业级SSD·回购</td><td class="txt">20cm首板</td><td class="num">14:26</td><td class="num">6.7</td><td class="num">0.39</td><td class="num">7.71</td></tr><tr><td>600879</td><td>航天电子</td><td>首板</td><td>航天配套</td><td class="txt">商业航天·无人系统</td><td class="txt">首板</td><td class="num">14:35</td><td class="num">4.0</td><td class="num">0.68</td><td class="num">15.56</td></tr><tr><td>000573</td><td>粤宏远Ａ</td><td>首板</td><td>地产</td><td class="txt">人形机器人·精密传动·收购</td><td class="txt">首板</td><td class="num">14:41</td><td class="num">5.7</td><td class="num">0.16</td><td class="num">1.44</td></tr><tr><td>600343</td><td>航天动力</td><td>首板</td><td>液体火箭</td><td class="txt">火箭发动机·航天科技</td><td class="txt">首板</td><td class="num">14:41</td><td class="num">5.7</td><td class="num">0.23</td><td class="num">5.47</td></tr><tr><td>688669</td><td>聚石化学</td><td>首板</td><td>改性塑料</td><td class="txt">光刻胶·回购</td><td class="txt">20cm首板</td><td class="num">14:43</td><td class="num">6.7</td><td class="num">0.16</td><td class="num">2.65</td></tr></tbody></table></div>
+<p class="small">列说明：<b>连板</b>取同花顺 <code>high_days</code>（如"4天2板"= 4 个交易日内 2 个涨停）；<b>题材标签</b>为多标签；<b>盘口身份</b>中的"反包(N天M板)"指断板后重新涨停；<b>首封</b>为当日第一次封板时间；<b>封单</b>取东财涨停池 <code>fund</code>（元→亿元）；<b>成交</b>为当日成交额（亿元）。</p><h2 id="s11">十一、苗头板块挖掘：商业航天"事件重启"、核聚变"会前埋伏"、半导体"广度足缺高度"</h2>
+<p>挖掘口径（与"涨幅排行"不同）：<b>按产业链角色聚合，而不是按申万二级行业聚合</b>——同属"通用设备"的减速器与机床节奏完全不同。判定"苗头"要同时满足三条：<b>① 两日沉淀</b>（12-07 已出现、12-08 家数增加）；<b>② 高度抬升</b>（出现连板或连板家数增加）；<b>③ 出现创新高个股</b>。三条缺一条只能算"异动"。</p>
+<div class="tablewrap"><table class="txt"><thead><tr><th>方向（多标签口径）</th><th class="num">12-03</th><th class="num">12-04</th><th class="num">12-07</th><th class="num">12-08</th><th>两日沉淀</th><th class="num">最高连板</th><th class="num">新高</th><th>判定</th></tr></thead><tbody>
+<tr><td><b>人形机器人链</b></td><td class="num">11</td><td class="num">4</td><td class="num">9</td><td class="num"><b>27</b></td><td class="txt">5 只续板（新疆火炬、华翔股份、新坐标、夏厦精密、天元智能）</td><td class="num">1 → 2</td><td class="num">3</td><td><span class="badge b-hi">主线（已确认）</span></td></tr>
+<tr><td><b>商业航天 / 军工</b></td><td class="num">7</td><td class="num">2</td><td class="num">2</td><td class="num"><b>13</b></td><td class="txt">0 只续板（纯首日集群）</td><td class="num">3 → 1</td><td class="num">0</td><td><span class="badge b-mid">苗头（事件重启，仅 1 日）</span></td></tr>
+<tr><td><b>半导体 / 存储 / 算力</b></td><td class="num">21</td><td class="num">11</td><td class="num">8</td><td class="num"><b>27</b></td><td class="txt">2 只跨线续板（华翔股份、天元智能）</td><td class="num">3 → 2</td><td class="num">1</td><td><span class="badge b-mid">苗头（广度足、无高度）</span></td></tr>
+<tr><td><b>核聚变 / 核电</b></td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num"><b>7</b></td><td class="txt">0 只续板（博菲电气 3 板今日炸板）</td><td class="num">3 → 1</td><td class="num">0</td><td><span class="badge b-mid">苗头（1 月大会前埋伏）</span></td></tr>
+<tr><td>量子 / 网安</td><td class="num">18</td><td class="num">11</td><td class="num">6</td><td class="num">5</td><td class="txt">连板组 3 只续板（电科网安、华立股份、长虹美菱）</td><td class="num">4 → 4</td><td class="num">2</td><td><span class="badge b-grey">退潮前兆（家数 18→5）</span></td></tr>
+<tr><td>消费农业</td><td class="num">3</td><td class="num">3</td><td class="num">5</td><td class="num">12</td><td class="txt">3 只续板（西安饮食、会稽山、中央商场）</td><td class="num">2 → 2</td><td class="num">2</td><td><span class="badge b-grey">政策脉冲</span></td></tr>
+</tbody></table></div>
+<p class="small">口径：按同花顺涨停原因文本做产业链关键词匹配（多标签，一只股可计入多条线），因此各线之和大于 108；这就是"广度"与"主标签只数"的差别。</p>
+
+<h3>11.1 商业航天 / 军工：最强的"新苗头"，但缺一个 2 板</h3>
+<ul>
+<li><b>为什么算苗头：</b>12-07 只有 2 家（博菲电气、三棵树），12-08 直接 <b>13 家</b>，全部是首板集群；催化是"珠海航展 12-07~13（超 1100 家企业、歼-35A 进馆）+ 航天局 12-06《重复使用运载火箭标准体系》+ 商飞 12-08 签 250 架（C919 210 架）"三件事叠加。</li>
+<li><b>缺陷：</b>最高身位只有 1 板、<b>0 只创新高</b>——说明是"低位补涨式集群"，不是"资金龙头带动的进攻"。这类集群的典型命运是"1~2 日游"，除非明天出现 2 板把它坐实。</li>
+<li><b>角色细分：</b>总装/主机（中国卫星 +7.5%、中航沈飞 -0.7%）没涨停，涨停的都是<b>配套与材料</b>（航天电子、航天发展、航天动力、航发科技、博云新材、西部材料、深圳新星、四创电子、泰嘉股份、奥普光电、爱乐达）。<b>配套先动、主机不动，是"题材扩散初期"的特征，不是主升。</b></li>
+<li><b>明日看点：</b>博云新材（14.76）、泰嘉股份（18.63）、航发科技（38.16）三只能否出 2 板——<b>出 1 只即升级为可做的支线</b>。</li>
+</ul>
+
+<h3>11.2 核聚变 / 核电：为 2027-01-08 大会提前埋伏</h3>
+<ul>
+<li><b>为什么算苗头：</b>12-03 至 12-07 每天只有 1 家，12-08 突然 <b>7 家</b>（西部材料、三祥新材、兰石重装、合锻智能、中国铀业、王子新材、博菲电气炸板）；催化是"ITER 首个 DSM 12-08 交付"（河南日报）+ 2027-01-08 合肥核聚变产业大会。</li>
+<li><b>结构：</b>全部首板、0 新高，但<b>成交做到了 40 亿</b>（西部材料 11.9 亿、兰石重装 4.3 亿、合锻智能 7.0 亿），说明是"有资金但没组织"的埋伏形态。</li>
+<li><b>怎么做：</b>不追首板，等回调：西部材料回踩 30.67（MA5）、兰石重装回踩 5.43（MA5）是低吸位；真正的主升在 12 月底至 1 月大会前一周。</li>
+</ul>
+
+<h3>11.3 半导体 / 存储 / 算力：广度已经足够，只差一个连板</h3>
+<ul>
+<li><b>广度：</b>多标签口径 27 只（12-07 仅 8 只），成交 158.3 亿，是当日成交额最大的方向；<b>高度：</b>最高只有 2 板（华翔股份跨线、天元智能跨线），本线内全是首板。</li>
+<li><b>为什么没高度：</b>资金在买"大票"——瑞芯微 39.8 亿、江淮汽车 20.5 亿、士兰微 10.0 亿、意华股份 10.1 亿，都是几百亿市值以上的票，<b>大票打不出连板，只能走趋势</b>。</li>
+<li><b>判断：</b>这条线的正确做法是<b>低吸不追板</b>（瑞芯微 228~232、意华 50.70~51.50）；连板机会只可能出现在小市值配套（创益通、联芸科技、博通集成）。</li>
+</ul>
+
+<h3>11.4 机器人链内部：谁在"角色轮动"</h3>
+<div class="tablewrap"><table class="txt"><thead><tr><th>产业链角色</th><th class="num">只数</th><th>代表股（身位）</th><th>轮动状态</th></tr></thead><tbody>
+<tr><td>丝杠 / 滚柱丝杠</td><td class="num">5</td><td>新疆火炬（8天5板）、北特科技（首板·新高）、新坐标（2 板）、夏厦精密（2 板）、兆丰股份（20cm 首板）</td><td><span class="badge b-hi">最强角色</span>丝杠国产化是核心叙事，2 板占 2 只</td></tr>
+<tr><td>减速器 / 关节模组</td><td class="num">7</td><td>宁波东力（12天6板·反包）、光洋股份（反包）、龙溪股份、圣龙股份、祥明智能（20cm）、国光电器、上海机电</td><td><span class="badge b-ok">活跃</span>反包股集中地，但封单普遍薄（宁波东力仅 0.13 亿）</td></tr>
+<tr><td>结构件 / 零部件</td><td class="num">7</td><td>华翔股份（2 板·新高）、襄阳轴承（破 5 日）、三联锻造（可转债获批）、金帝股份、粤宏远A、长城科技、瑞鹄模具</td><td><span class="badge b-ok">接力</span>业绩能对上的最多，是主线里"基本面派"的落脚点</td></tr>
+<tr><td>具身智能 / 数据 / 测试</td><td class="num">3</td><td>海天瑞声（20cm）、东方中科、欧菲光（机器视觉）</td><td><span class="badge b-info">补涨</span>小市值弹性，跟随不领涨</td></tr>
+<tr><td>整机 / 系统集成</td><td class="num">1</td><td>天元智能（2 板，机器人集成+半导体阀门）</td><td><span class="badge b-grey">跟不上</span>整机只有 1 只，说明资金炒的是零部件而非整机</td></tr>
+<tr><td>功能材料 / 其他</td><td class="num">4</td><td>鹿山新材（电子皮肤）、奥普光电、麦迪科技（康养机器人）、华辰装备（工业母机）</td><td><span class="badge b-grey">边缘</span>叙事漂亮但成交小</td></tr>
+</tbody></table></div>
+<p class="note"><b>苗头结论：</b>机器人是<b>已确认的主线</b>（两日沉淀 5 只 + 高度 1→2 板 + 3 只新高，三样齐）；真正的"新苗头"是<b>商业航天/军工</b>（13 家首日集群，需明日 1 个 2 板确认）与<b>核聚变/核电</b>（7 家首板、40 亿成交，等 1 月大会）；<b>量子链已从 18 家掉到 5 家，是退潮前兆</b>，只做电科网安的弱转强，不加仓。</p><h2 id="s12">十二、明日盯盘清单：3 个板块、6 只票、5 个阈值</h2>
+<div class="chk">
+<h3>开盘前（9:00~9:25）</h3>
+<ol>
+<li><b>看竞价三件事：</b>机器人核心（拓普集团、三花智控、绿的谐波、北特科技）是否翻红；昨日 13 只连板竞价中位数（&gt;+2% 强 / &lt;0% 弱）；创业板指是否高开在 2335.84 上方。</li>
+<li><b>看隔夜：</b>费半与英伟达（12-09 盘后季报）、纽约金（3809.65）、纳指。<b>半导体链的竞价方向基本由隔夜决定。</b></li>
+</ol>
+<h3>盘中（9:30~14:30）五个阈值，直接对应仓位</h3>
+<ol>
+<li><b>涨停家数 &gt;90 家 + 跌停 &lt;10 家</b> → 仓位可到 5~6 成，主线 2 进 3 可做 2 只。</li>
+<li><b>涨停家数 &lt;80 家 或 跌停 &gt;15 家</b> → 降到 2~3 成，只留低吸仓，不新增打板。</li>
+<li><b>炸板率 &gt;25%</b>（炸板数 / (涨停+炸板)） → 当天不打任何板；今天 18.8% 是健康线。</li>
+<li><b>三市成交 &lt;1.5 万亿</b>（今天 1.57 万亿） → 只低吸，不追高；&lt;1.4 万亿则清掉追高仓。</li>
+<li><b>上证 3600 / 创业板 2363.23（MA20）</b> → 上证丢了 3600 且创业板不能收复 2363，视为反抽结束，减到 2 成。</li>
+</ol>
+<h3>三只"风向标"（不是买入建议，是信号）</h3>
+<ol>
+<li><b>电科网安 002268（22.51）</b>：5 进 6 成功 → 情绪高度打开，可做 2 进 3；断板且次日不能反包 → 量子链退潮，别碰所有 3 板以上。</li>
+<li><b>华翔股份 603112（21.10）</b>：机器人链 2 进 3 的旗手，它封住 → 机器人链明天还有 8~12 家涨停；它开板不封 → 主线降级为"一日游"。</li>
+<li><b>博云新材 002297（14.76）</b>：商业航天/大飞机的 2 板试金石，它出 2 板 → 航展线可以做到 12-13；它炸板 → 整条线第二天就散。</li>
+</ol>
+</div>
+<div class="tablewrap"><table class="txt"><thead><tr><th>维度</th><th>今日（2026-12-08）读数</th><th>明日健康线</th><th>破线怎么办</th></tr></thead><tbody>
+<tr><td>涨停 / 跌停</td><td class="num">108 / 4</td><td class="num">≥90 / ≤10</td><td>&lt;80 或 &gt;15 → 仓位砍半</td></tr>
+<tr><td>封板率 / 炸板率</td><td class="num">81.2% / 18.8%</td><td class="num">≥78% / ≤20%</td><td>炸板率 &gt;25% → 当日不打板</td></tr>
+<tr><td>连板家数 / 最高身位</td><td class="num">13 / 7天5板</td><td class="num">≥12 / 出现 6 板或新 3 板</td><td>连板 &lt;8 → 确认"反抽非启动"</td></tr>
+<tr><td>昨日涨停今日溢价</td><td class="num">+3.02%（中位）</td><td class="num">≥+1.5%</td><td>转负 → 次日只做低吸</td></tr>
+<tr><td>成交额</td><td class="num">15,687 亿</td><td class="num">≥1.6 万亿</td><td>&lt;1.5 万亿 → 不加仓</td></tr>
+<tr><td>上证 / 创业板</td><td class="num">3639.59（MA5 3638.14）/ 2335.84</td><td class="num">守住 3600 / 收复 2363.23</td><td>双双破线 → 减到 2 成</td></tr>
+</tbody></table></div><div class="risk"><b>风险提示：</b>本文所有判断均为复盘推演，不构成投资建议。文中价格、均线、封单、换手等数据取自 2026-12-08 收盘后的公开接口，明日盘中会变；"修复概率""延续/退潮"均为基于当日盘口的推断，并已在各节给出证伪条件，出现证伪条件应立即放弃原判断。短线打板为高风险交易，单只个股仓位建议不超过总仓位 20%。</div>
+<div class="src">
+<b>数据来源与口径（全部为 2026-12-08 收盘后抓取）</b><br>
+1. 涨停池 / 跌停池 / 炸板池：东方财富 <code>getTopicZTPool</code>、<code>getTopicDTPool</code>、<code>getTopicZBPool</code>，家数以 <code>tc</code> 为准（108 / 4 / 25）；封单金额取 <code>fund</code>，连板数取 <code>lbc</code>，统计天数与涨停次数取 <code>zttj</code>。<br>
+2. 涨停原因、涨停类型（换手板/一字板/T字板）、<code>high_days</code>、断板标记（<code>change_tag=LIMIT_BACK</code>）：同花顺 <code>limit_up_pool</code>（当日 108 只与东财池逐只对应）。<br>
+3. 板块排行：同花顺 <code>block_top</code>；全市场快照（5582 只）用于涨跌家数、涨幅分布、中位数；指数与个股日 K（含 12-08）取新浪 <code>getKLineData</code>，MA5/10/20/60 与 60 日新高均为自算。<br>
+4. 催化事件来源：特斯拉 12-04 股东大会（2027Q4 量产 100 万台/年）、三星 Q4 DRAM 涨价 20%（12-08）、美银存储上行至 2030、珠海航展 12-07~13、航天局 12-06《重复使用运载火箭标准体系》、商飞 12-08 签 250 架（C919 210 架）、ITER 首个 DSM 12-08 交付、OpenAI/Anthropic 后量子迁移提前至 2027H1（12-07）、12-07 政治局会议、工信部等五部门 12-08 乳业 2030 目标、央行连续 25 个月增持黄金。<br>
+<b>待确认项：</b>① 龙虎榜（15:30 时尚未生成，全文未引用任何席位数据）；② 北交所 30cm 涨停标的未纳入同花顺涨停池（<code>filter=HS,GEM2STAR</code>），故 108 只不含北证；③ 炸板原因、资金意图、次日修复概率均为推断；④ 中央经济工作会议具体日期、CES 2027 具体日程为公开预期，未逐条核实到官方公告；⑤ 泰嘉股份、博云新材等个股的订单细节以公司公告为准，本文仅按公开新闻口径归类。<br>
+<b>免责声明：</b>本文为个人复盘记录，不构成任何投资建议或买卖依据。
+</div>
+</div>
+</body>
+</html>
